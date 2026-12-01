@@ -1,4 +1,204 @@
 Neue Termine: 0
-Geänderte Termine: 0
+Geänderte Termine: 20
 Entfernte Termine: 0
-Unveränderte Termine: 58
+Unveränderte Termine: 38
+
+GEÄNDERT: lesiw-m-20261201@kalender-automation.local
+--- alt
++++ neu
+@@ -2,4 +2,4 @@
+ DTSTART;VALUE=DATE:20261201
+ DTEND;VALUE=DATE:20261202
+ SUMMARY:X - Wunschfrei
+-DESCRIPTION:Person: Lesiw M.\; Dienstkürzel: X\; Dienst: Wunschfrei\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: keine weiteren erkannt\; Dauer: 8 Stunden\; Beginn laut Plan unbekannt
++DESCRIPTION:Person: Lesiw M.\; Dienstkürzel: X\; Dienst: Wunschfrei\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: keine weiteren erkannt\; Dauer: 8 Stunden\; Beginn laut Plan unbekannt
+
+GEÄNDERT: lesiw-m-20261202@kalender-automation.local
+--- alt
++++ neu
+@@ -2,4 +2,4 @@
+ DTSTART;VALUE=DATE:20261202
+ DTEND;VALUE=DATE:20261203
+ SUMMARY:XR - Wunschfrei
+-DESCRIPTION:Person: Lesiw M.\; Dienstkürzel: XR\; Dienst: Wunschfrei\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: keine weiteren erkannt\; Dauer: 8 Stunden\; Beginn laut Plan unbekannt
++DESCRIPTION:Person: Lesiw M.\; Dienstkürzel: XR\; Dienst: Wunschfrei\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: keine weiteren erkannt\; Dauer: 8 Stunden\; Beginn laut Plan unbekannt
+
+GEÄNDERT: lesiw-m-20261203@kalender-automation.local
+--- alt
++++ neu
+@@ -2,4 +2,4 @@
+ DTSTART;VALUE=DATE:20261203
+ DTEND;VALUE=DATE:20261204
+ SUMMARY:XR - Wunschfrei
+-DESCRIPTION:Person: Lesiw M.\; Dienstkürzel: XR\; Dienst: Wunschfrei\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: keine weiteren erkannt\; Dauer: 8 Stunden\; Beginn laut Plan unbekannt
++DESCRIPTION:Person: Lesiw M.\; Dienstkürzel: XR\; Dienst: Wunschfrei\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: keine weiteren erkannt\; Dauer: 8 Stunden\; Beginn laut Plan unbekannt
+
+GEÄNDERT: lesiw-m-20261204@kalender-automation.local
+--- alt
++++ neu
+@@ -2,4 +2,4 @@
+ DTSTART;TZID=Europe/Vienna:20261204T060000
+ DTEND;TZID=Europe/Vienna:20261204T180000
+ SUMMARY:B1F - Tour B1 - Fahrer - 06:00-18:00
+-DESCRIPTION:Person: Lesiw M.\; Dienstkürzel: B1F\; Dienst: Tour B1 - Fahrer - 06:00-18:00\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: Obereder J. (B1T Rolle T)\, Wieser G. (B1B Rolle B)
++DESCRIPTION:Person: Lesiw M.\; Dienstkürzel: B1F\; Dienst: Tour B1 - Fahrer - 06:00-18:00\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Obereder J. (B1T Rolle T)\, Wieser G. (B1B Rolle B)
+
+GEÄNDERT: lesiw-m-20261207@kalender-automation.local
+--- alt
++++ neu
+@@ -2,4 +2,4 @@
+ DTSTART;TZID=Europe/Vienna:20261207T063000
+ DTEND;TZID=Europe/Vienna:20261207T183000
+ SUMMARY:B2F - Tour B2 - Fahrer - 06:30-18:30
+-DESCRIPTION:Person: Lesiw M.\; Dienstkürzel: B2F\; Dienst: Tour B2 - Fahrer - 06:30-18:30\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: Liening M. (B2T Rolle T)\, Poosch T. (B2B Rolle B)
++DESCRIPTION:Person: Lesiw M.\; Dienstkürzel: B2F\; Dienst: Tour B2 - Fahrer - 06:30-18:30\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Liening M. (B2T Rolle T)
+
+GEÄNDERT: lesiw-m-20261209@kalender-automation.local
+--- alt
++++ neu
+@@ -2,4 +2,4 @@
+ DTSTART;TZID=Europe/Vienna:20261209T063000
+ DTEND;TZID=Europe/Vienna:20261209T183000
+ SUMMARY:B2F - Tour B2 - Fahrer - 06:30-18:30
+-DESCRIPTION:Person: Lesiw M.\; Dienstkürzel: B2F\; Dienst: Tour B2 - Fahrer - 06:30-18:30\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: Liening M. (B2T Rolle T)\, Putz J. (B2B Rolle B)
++DESCRIPTION:Person: Lesiw M.\; Dienstkürzel: B2F\; Dienst: Tour B2 - Fahrer - 06:30-18:30\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Liening M. (B2T Rolle T)
+
+GEÄNDERT: lesiw-m-20261210@kalender-automation.local
+--- alt
++++ neu
+@@ -2,4 +2,4 @@
+ DTSTART;TZID=Europe/Vienna:20261210T060000
+ DTEND;TZID=Europe/Vienna:20261210T180000
+ SUMMARY:B1F - Tour B1 - Fahrer - 06:00-18:00
+-DESCRIPTION:Person: Lesiw M.\; Dienstkürzel: B1F\; Dienst: Tour B1 - Fahrer - 06:00-18:00\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: Birkus D. (B1B Rolle B)\, Haritopoulos M. (B1T Rolle T)
++DESCRIPTION:Person: Lesiw M.\; Dienstkürzel: B1F\; Dienst: Tour B1 - Fahrer - 06:00-18:00\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Birkus D. (B1B Rolle B)\, Haritopoulos M. (B1T Rolle T)
+
+GEÄNDERT: lesiw-m-20261211@kalender-automation.local
+--- alt
++++ neu
+@@ -2,4 +2,4 @@
+ DTSTART;TZID=Europe/Vienna:20261211T060000
+ DTEND;TZID=Europe/Vienna:20261211T180000
+ SUMMARY:B1F - Tour B1 - Fahrer - 06:00-18:00
+-DESCRIPTION:Person: Lesiw M.\; Dienstkürzel: B1F\; Dienst: Tour B1 - Fahrer - 06:00-18:00\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: Kohlböck J. (B1T Rolle T)\, Poosch T. (B1B Rolle B)
++DESCRIPTION:Person: Lesiw M.\; Dienstkürzel: B1F\; Dienst: Tour B1 - Fahrer - 06:00-18:00\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Kohlböck J. (B1T Rolle T)\, Poosch T. (B1B Rolle B)\, ZD FSJ ohne RS (B1F Rolle F)
+
+GEÄNDERT: lesiw-m-20261214@kalender-automation.local
+--- alt
++++ neu
+@@ -2,4 +2,4 @@
+ DTSTART;TZID=Europe/Vienna:20261214T080000
+ DTEND;TZID=Europe/Vienna:20261214T193000
+ SUMMARY:B3F - Tour B3 - Fahrer - 08:00-19:30
+-DESCRIPTION:Person: Lesiw M.\; Dienstkürzel: B3F\; Dienst: Tour B3 - Fahrer - 08:00-19:30\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: Weiß I. (B3T Rolle T)
++DESCRIPTION:Person: Lesiw M.\; Dienstkürzel: B3F\; Dienst: Tour B3 - Fahrer - 08:00-19:30\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Weiß I. (B3T Rolle T)
+
+GEÄNDERT: lesiw-m-20261215@kalender-automation.local
+--- alt
++++ neu
+@@ -2,4 +2,4 @@
+ DTSTART;TZID=Europe/Vienna:20261215T080000
+ DTEND;TZID=Europe/Vienna:20261215T193000
+ SUMMARY:B3F - Tour B3 - Fahrer - 08:00-19:30
+-DESCRIPTION:Person: Lesiw M.\; Dienstkürzel: B3F\; Dienst: Tour B3 - Fahrer - 08:00-19:30\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: Ehrenreich D. (B3T Rolle T)
++DESCRIPTION:Person: Lesiw M.\; Dienstkürzel: B3F\; Dienst: Tour B3 - Fahrer - 08:00-19:30\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Ehrenreich D. (B3T Rolle T)
+
+GEÄNDERT: lesiw-m-20261217@kalender-automation.local
+--- alt
++++ neu
+@@ -2,4 +2,4 @@
+ DTSTART;TZID=Europe/Vienna:20261217T060000
+ DTEND;TZID=Europe/Vienna:20261217T180000
+ SUMMARY:B1F - Tour B1 - Fahrer - 06:00-18:00
+-DESCRIPTION:Person: Lesiw M.\; Dienstkürzel: B1F\; Dienst: Tour B1 - Fahrer - 06:00-18:00\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: Hotter P. (B1T Rolle T)\, Wienerroither C (B1B Rolle B)
++DESCRIPTION:Person: Lesiw M.\; Dienstkürzel: B1F\; Dienst: Tour B1 - Fahrer - 06:00-18:00\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Hotter P. (B1T Rolle T)\, Wienerroither C (B1B Rolle B)
+
+GEÄNDERT: lesiw-m-20261218@kalender-automation.local
+--- alt
++++ neu
+@@ -2,4 +2,4 @@
+ DTSTART;TZID=Europe/Vienna:20261218T063000
+ DTEND;TZID=Europe/Vienna:20261218T183000
+ SUMMARY:B2F - Tour B2 - Fahrer - 06:30-18:30
+-DESCRIPTION:Person: Lesiw M.\; Dienstkürzel: B2F\; Dienst: Tour B2 - Fahrer - 06:30-18:30\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: Obereder J. (B2T Rolle T)\, Schneckenleit.F (B2B Rolle B)
++DESCRIPTION:Person: Lesiw M.\; Dienstkürzel: B2F\; Dienst: Tour B2 - Fahrer - 06:30-18:30\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Obereder J. (B2T Rolle T)\, Schneckenleit.F (B2B Rolle B)
+
+GEÄNDERT: lesiw-m-20261221@kalender-automation.local
+--- alt
++++ neu
+@@ -2,4 +2,4 @@
+ DTSTART;TZID=Europe/Vienna:20261221T063000
+ DTEND;TZID=Europe/Vienna:20261221T173000
+ SUMMARY:T2F - Tour T2 - Fahrer - 06:30-17:30
+-DESCRIPTION:Person: Lesiw M.\; Dienstkürzel: T2F\; Dienst: Tour T2 - Fahrer - 06:30-17:30\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: Mete A. (T2T Rolle T)\, Obereder J. (T2B Rolle B)
++DESCRIPTION:Person: Lesiw M.\; Dienstkürzel: T2F\; Dienst: Tour T2 - Fahrer - 06:30-17:30\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Mete A. (T2T Rolle T)\, Obereder J. (T2B Rolle B)
+
+GEÄNDERT: lesiw-m-20261222@kalender-automation.local
+--- alt
++++ neu
+@@ -2,4 +2,4 @@
+ DTSTART;TZID=Europe/Vienna:20261222T063000
+ DTEND;TZID=Europe/Vienna:20261222T173000
+ SUMMARY:T1F - Tour T1 - Fahrer - 06:30-17:30
+-DESCRIPTION:Person: Lesiw M.\; Dienstkürzel: T1F\; Dienst: Tour T1 - Fahrer - 06:30-17:30\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: Schneckenleit.F (T1T Rolle T)
++DESCRIPTION:Person: Lesiw M.\; Dienstkürzel: T1F\; Dienst: Tour T1 - Fahrer - 06:30-17:30\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Schneckenleit.F (T1T Rolle T)
+
+GEÄNDERT: lesiw-m-20261223@kalender-automation.local
+--- alt
++++ neu
+@@ -2,4 +2,4 @@
+ DTSTART;TZID=Europe/Vienna:20261223T063000
+ DTEND;TZID=Europe/Vienna:20261223T183000
+ SUMMARY:B2F - Tour B2 - Fahrer - 06:30-18:30
+-DESCRIPTION:Person: Lesiw M.\; Dienstkürzel: B2F\; Dienst: Tour B2 - Fahrer - 06:30-18:30\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: Obereder J. (B2T Rolle T)\, Sykyta J. (B2B Rolle B)
++DESCRIPTION:Person: Lesiw M.\; Dienstkürzel: B2F\; Dienst: Tour B2 - Fahrer - 06:30-18:30\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Obereder J. (B2T Rolle T)\, Sykyta J. (B2B Rolle B)
+
+GEÄNDERT: lesiw-m-20261224@kalender-automation.local
+--- alt
++++ neu
+@@ -2,4 +2,4 @@
+ DTSTART;TZID=Europe/Vienna:20261224T080000
+ DTEND;TZID=Europe/Vienna:20261224T193000
+ SUMMARY:B3F - Tour B3 - Fahrer - 08:00-19:30
+-DESCRIPTION:Person: Lesiw M.\; Dienstkürzel: B3F\; Dienst: Tour B3 - Fahrer - 08:00-19:30\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: Dunkelmann L. (B3T Rolle T)
++DESCRIPTION:Person: Lesiw M.\; Dienstkürzel: B3F\; Dienst: Tour B3 - Fahrer - 08:00-19:30\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Dunkelmann L. (B3T Rolle T)
+
+GEÄNDERT: lesiw-m-20261228@kalender-automation.local
+--- alt
++++ neu
+@@ -2,4 +2,4 @@
+ DTSTART;TZID=Europe/Vienna:20261228T060000
+ DTEND;TZID=Europe/Vienna:20261228T180000
+ SUMMARY:B1F - Tour B1 - Fahrer - 06:00-18:00
+-DESCRIPTION:Person: Lesiw M.\; Dienstkürzel: B1F\; Dienst: Tour B1 - Fahrer - 06:00-18:00\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: Prenninger J. (B1B Rolle B)\, Schneckenleit.F (B1T Rolle T)
++DESCRIPTION:Person: Lesiw M.\; Dienstkürzel: B1F\; Dienst: Tour B1 - Fahrer - 06:00-18:00\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Prenninger J. (B1B Rolle B)\, Schneckenleit.F (B1T Rolle T)
+
+GEÄNDERT: lesiw-m-20261229@kalender-automation.local
+--- alt
++++ neu
+@@ -2,4 +2,4 @@
+ DTSTART;TZID=Europe/Vienna:20261229T070000
+ DTEND;TZID=Europe/Vienna:20261229T173000
+ SUMMARY:T4F - Tour T4 - Fahrer - 07:00-17:30
+-DESCRIPTION:Person: Lesiw M.\; Dienstkürzel: T4F\; Dienst: Tour T4 - Fahrer - 07:00-17:30\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: Ebner L. (T4T Rolle T)
++DESCRIPTION:Person: Lesiw M.\; Dienstkürzel: T4F\; Dienst: Tour T4 - Fahrer - 07:00-17:30\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Ebner L. (T4T Rolle T)
+
+GEÄNDERT: lesiw-m-20261230@kalender-automation.local
+--- alt
++++ neu
+@@ -2,4 +2,4 @@
+ DTSTART;TZID=Europe/Vienna:20261230T060000
+ DTEND;TZID=Europe/Vienna:20261230T180000
+ SUMMARY:B1F - Tour B1 - Fahrer - 06:00-18:00
+-DESCRIPTION:Person: Lesiw M.\; Dienstkürzel: B1F\; Dienst: Tour B1 - Fahrer - 06:00-18:00\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: Fleckl L. (B1B Rolle B)\, Tisvani E. (B1T Rolle T)
++DESCRIPTION:Person: Lesiw M.\; Dienstkürzel: B1F\; Dienst: Tour B1 - Fahrer - 06:00-18:00\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Fleckl L. (B1B Rolle B)\, Tisvani E. (B1T Rolle T)
+
+GEÄNDERT: lesiw-m-20261231@kalender-automation.local
+--- alt
++++ neu
+@@ -2,4 +2,4 @@
+ DTSTART;TZID=Europe/Vienna:20261231T080000
+ DTEND;TZID=Europe/Vienna:20261231T193000
+ SUMMARY:B3F - Tour B3 - Fahrer - 08:00-19:30
+-DESCRIPTION:Person: Lesiw M.\; Dienstkürzel: B3F\; Dienst: Tour B3 - Fahrer - 08:00-19:30\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: keine weiteren erkannt
++DESCRIPTION:Person: Lesiw M.\; Dienstkürzel: B3F\; Dienst: Tour B3 - Fahrer - 08:00-19:30\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: keine weiteren erkannt

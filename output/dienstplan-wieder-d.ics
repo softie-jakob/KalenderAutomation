@@ -22,7 +22,7 @@ END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:wieder-d-20261001@kalender-automation.local
-DTSTAMP:20261117T193157Z
+DTSTAMP:20261201T203454Z
 DTSTART;VALUE=DATE:20261001
 DTEND;VALUE=DATE:20261002
 SUMMARY:05B - Unbekanntes Dienstkürzel
@@ -33,7 +33,7 @@ DESCRIPTION:Person: Wieder D.\; Dienstkürzel: 05B\; Dienst: Unbekanntes Di
 END:VEVENT
 BEGIN:VEVENT
 UID:wieder-d-20261002@kalender-automation.local
-DTSTAMP:20261117T193157Z
+DTSTAMP:20261201T203454Z
 DTSTART;TZID=Europe/Vienna:20261002T063000
 DTEND;TZID=Europe/Vienna:20261002T183000
 SUMMARY:B2B - Tour B2 - BF - 06:30-18:30
@@ -43,7 +43,7 @@ DESCRIPTION:Person: Wieder D.\; Dienstkürzel: B2B\; Dienst: Tour B2 - BF -
 END:VEVENT
 BEGIN:VEVENT
 UID:wieder-d-20261005@kalender-automation.local
-DTSTAMP:20261117T193157Z
+DTSTAMP:20261201T203454Z
 DTSTART;TZID=Europe/Vienna:20261005T060000
 DTEND;TZID=Europe/Vienna:20261005T180000
 SUMMARY:06B - Tour 6 - BF - 06:00-18:00
@@ -53,7 +53,7 @@ DESCRIPTION:Person: Wieder D.\; Dienstkürzel: 06B\; Dienst: Tour 6 - BF -
 END:VEVENT
 BEGIN:VEVENT
 UID:wieder-d-20261007@kalender-automation.local
-DTSTAMP:20261117T193157Z
+DTSTAMP:20261201T203454Z
 DTSTART;TZID=Europe/Vienna:20261007T063000
 DTEND;TZID=Europe/Vienna:20261007T173000
 SUMMARY:T1T - Tour T1 - TF - 06:30-17:30
@@ -63,7 +63,7 @@ DESCRIPTION:Person: Wieder D.\; Dienstkürzel: T1T\; Dienst: Tour T1 - TF -
 END:VEVENT
 BEGIN:VEVENT
 UID:wieder-d-20261008@kalender-automation.local
-DTSTAMP:20261117T193157Z
+DTSTAMP:20261201T203454Z
 DTSTART;TZID=Europe/Vienna:20261008T073000
 DTEND;TZID=Europe/Vienna:20261008T173000
 SUMMARY:T5T - Tour T5 - TF - 07:30-17:30
@@ -73,7 +73,7 @@ DESCRIPTION:Person: Wieder D.\; Dienstkürzel: T5T\; Dienst: Tour T5 - TF -
 END:VEVENT
 BEGIN:VEVENT
 UID:wieder-d-20261009@kalender-automation.local
-DTSTAMP:20261117T193157Z
+DTSTAMP:20261201T203454Z
 DTSTART;TZID=Europe/Vienna:20261009T063000
 DTEND;TZID=Europe/Vienna:20261009T173000
 SUMMARY:T1T - Tour T1 - TF - 06:30-17:30
@@ -83,7 +83,7 @@ DESCRIPTION:Person: Wieder D.\; Dienstkürzel: T1T\; Dienst: Tour T1 - TF -
 END:VEVENT
 BEGIN:VEVENT
 UID:wieder-d-20261012@kalender-automation.local
-DTSTAMP:20261117T193157Z
+DTSTAMP:20261201T203454Z
 DTSTART;TZID=Europe/Vienna:20261012T063000
 DTEND;TZID=Europe/Vienna:20261012T173000
 SUMMARY:T3T - Tour T3 - TF - 06:30-17:30
@@ -93,7 +93,7 @@ DESCRIPTION:Person: Wieder D.\; Dienstkürzel: T3T\; Dienst: Tour T3 - TF -
 END:VEVENT
 BEGIN:VEVENT
 UID:wieder-d-20261014@kalender-automation.local
-DTSTAMP:20261117T193157Z
+DTSTAMP:20261201T203454Z
 DTSTART;TZID=Europe/Vienna:20261014T070000
 DTEND;TZID=Europe/Vienna:20261014T173000
 SUMMARY:T4T - Tour T4 - TF - 07:00-17:30
@@ -103,7 +103,7 @@ DESCRIPTION:Person: Wieder D.\; Dienstkürzel: T4T\; Dienst: Tour T4 - TF -
 END:VEVENT
 BEGIN:VEVENT
 UID:wieder-d-20261015@kalender-automation.local
-DTSTAMP:20261117T193157Z
+DTSTAMP:20261201T203454Z
 DTSTART;TZID=Europe/Vienna:20261015T063000
 DTEND;TZID=Europe/Vienna:20261015T183000
 SUMMARY:B2T - Tour B2 - TF - 06:30-18:30
@@ -113,7 +113,7 @@ DESCRIPTION:Person: Wieder D.\; Dienstkürzel: B2T\; Dienst: Tour B2 - TF -
 END:VEVENT
 BEGIN:VEVENT
 UID:wieder-d-20261016@kalender-automation.local
-DTSTAMP:20261117T193157Z
+DTSTAMP:20261201T203454Z
 DTSTART;TZID=Europe/Vienna:20261016T080000
 DTEND;TZID=Europe/Vienna:20261016T193000
 SUMMARY:B3T - Tour B3 - TF - 08:00-19:30
@@ -123,7 +123,7 @@ DESCRIPTION:Person: Wieder D.\; Dienstkürzel: B3T\; Dienst: Tour B3 - TF -
 END:VEVENT
 BEGIN:VEVENT
 UID:wieder-d-20261019@kalender-automation.local
-DTSTAMP:20261117T193157Z
+DTSTAMP:20261201T203454Z
 DTSTART;TZID=Europe/Vienna:20261019T060000
 DTEND;TZID=Europe/Vienna:20261019T180000
 SUMMARY:B1T - Tour B1 - TF - 06:00-18:00
@@ -133,7 +133,7 @@ DESCRIPTION:Person: Wieder D.\; Dienstkürzel: B1T\; Dienst: Tour B1 - TF -
 END:VEVENT
 BEGIN:VEVENT
 UID:wieder-d-20261021@kalender-automation.local
-DTSTAMP:20261117T193157Z
+DTSTAMP:20261201T203454Z
 DTSTART;TZID=Europe/Vienna:20261021T080000
 DTEND;TZID=Europe/Vienna:20261021T193000
 SUMMARY:B3T - Tour B3 - TF - 08:00-19:30
@@ -143,7 +143,7 @@ DESCRIPTION:Person: Wieder D.\; Dienstkürzel: B3T\; Dienst: Tour B3 - TF -
 END:VEVENT
 BEGIN:VEVENT
 UID:wieder-d-20261022@kalender-automation.local
-DTSTAMP:20261117T193157Z
+DTSTAMP:20261201T203454Z
 DTSTART;TZID=Europe/Vienna:20261022T060000
 DTEND;TZID=Europe/Vienna:20261022T180000
 SUMMARY:R2B - RTW 2 - BF - 6:00-18:00
@@ -153,7 +153,7 @@ DESCRIPTION:Person: Wieder D.\; Dienstkürzel: R2B\; Dienst: RTW 2 - BF - 6
 END:VEVENT
 BEGIN:VEVENT
 UID:wieder-d-20261024@kalender-automation.local
-DTSTAMP:20261117T193157Z
+DTSTAMP:20261201T203454Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:03B - Unbekanntes Dienstkürzel
@@ -164,7 +164,7 @@ DESCRIPTION:Person: Wieder D.\; Dienstkürzel: 03B\; Dienst: Unbekanntes Di
 END:VEVENT
 BEGIN:VEVENT
 UID:wieder-d-20261027@kalender-automation.local
-DTSTAMP:20261117T193157Z
+DTSTAMP:20261201T203454Z
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261028
 SUMMARY:A - LSt Ausbildung 8h
@@ -174,7 +174,7 @@ DESCRIPTION:Person: Wieder D.\; Dienstkürzel: A\; Dienst: LSt Ausbildung 8
 END:VEVENT
 BEGIN:VEVENT
 UID:wieder-d-20261028@kalender-automation.local
-DTSTAMP:20261117T193157Z
+DTSTAMP:20261201T203454Z
 DTSTART;TZID=Europe/Vienna:20261028T080000
 DTEND;TZID=Europe/Vienna:20261028T193000
 SUMMARY:B3T - Tour B3 - TF - 08:00-19:30
@@ -184,7 +184,7 @@ DESCRIPTION:Person: Wieder D.\; Dienstkürzel: B3T\; Dienst: Tour B3 - TF -
 END:VEVENT
 BEGIN:VEVENT
 UID:wieder-d-20261029@kalender-automation.local
-DTSTAMP:20261117T193157Z
+DTSTAMP:20261201T203454Z
 DTSTART;TZID=Europe/Vienna:20261029T073000
 DTEND;TZID=Europe/Vienna:20261029T193000
 SUMMARY:R4B - RTW 4 - BF - 7:30-19:30
@@ -194,7 +194,7 @@ DESCRIPTION:Person: Wieder D.\; Dienstkürzel: R4B\; Dienst: RTW 4 - BF - 7
 END:VEVENT
 BEGIN:VEVENT
 UID:wieder-d-20261030@kalender-automation.local
-DTSTAMP:20261117T193157Z
+DTSTAMP:20261201T203454Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20261031
 SUMMARY:A - LSt Ausbildung 8h
@@ -204,7 +204,7 @@ DESCRIPTION:Person: Wieder D.\; Dienstkürzel: A\; Dienst: LSt Ausbildung 8
 END:VEVENT
 BEGIN:VEVENT
 UID:wieder-d-20261102@kalender-automation.local
-DTSTAMP:20261117T193157Z
+DTSTAMP:20261201T203454Z
 DTSTART;TZID=Europe/Vienna:20261102T070000
 DTEND;TZID=Europe/Vienna:20261102T190000
 SUMMARY:Ü1B - Tour Ü1 - BF - 07:00-19:00
@@ -214,7 +214,7 @@ DESCRIPTION:Person: Wieder D.\; Dienstkürzel: Ü1B\; Dienst: Tour Ü1 - BF
 END:VEVENT
 BEGIN:VEVENT
 UID:wieder-d-20261103@kalender-automation.local
-DTSTAMP:20261117T193157Z
+DTSTAMP:20261201T203454Z
 DTSTART;TZID=Europe/Vienna:20261103T073000
 DTEND;TZID=Europe/Vienna:20261103T193000
 SUMMARY:R3B - RTW 3 - BF - 7:30-19:30
@@ -224,7 +224,7 @@ DESCRIPTION:Person: Wieder D.\; Dienstkürzel: R3B\; Dienst: RTW 3 - BF - 7
 END:VEVENT
 BEGIN:VEVENT
 UID:wieder-d-20261105@kalender-automation.local
-DTSTAMP:20261117T193157Z
+DTSTAMP:20261201T203454Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:02T - Unbekanntes Dienstkürzel
@@ -234,7 +234,7 @@ DESCRIPTION:Person: Wieder D.\; Dienstkürzel: 02T\; Dienst: Unbekanntes Di
 END:VEVENT
 BEGIN:VEVENT
 UID:wieder-d-20261106@kalender-automation.local
-DTSTAMP:20261117T193157Z
+DTSTAMP:20261201T203454Z
 DTSTART;TZID=Europe/Vienna:20261106T080000
 DTEND;TZID=Europe/Vienna:20261106T193000
 SUMMARY:14B - Tour 14 - BF - 08:00-19:30
@@ -244,7 +244,7 @@ DESCRIPTION:Person: Wieder D.\; Dienstkürzel: 14B\; Dienst: Tour 14 - BF -
 END:VEVENT
 BEGIN:VEVENT
 UID:wieder-d-20261109@kalender-automation.local
-DTSTAMP:20261117T193157Z
+DTSTAMP:20261201T203454Z
 DTSTART;TZID=Europe/Vienna:20261109T073000
 DTEND;TZID=Europe/Vienna:20261109T173000
 SUMMARY:T6T - Tour T6 - TF - 07:30-17:30
@@ -254,7 +254,7 @@ DESCRIPTION:Person: Wieder D.\; Dienstkürzel: T6T\; Dienst: Tour T6 - TF -
 END:VEVENT
 BEGIN:VEVENT
 UID:wieder-d-20261110@kalender-automation.local
-DTSTAMP:20261117T193157Z
+DTSTAMP:20261201T203454Z
 DTSTART;TZID=Europe/Vienna:20261110T070000
 DTEND;TZID=Europe/Vienna:20261110T173000
 SUMMARY:T4T - Tour T4 - TF - 07:00-17:30
@@ -264,7 +264,7 @@ DESCRIPTION:Person: Wieder D.\; Dienstkürzel: T4T\; Dienst: Tour T4 - TF -
 END:VEVENT
 BEGIN:VEVENT
 UID:wieder-d-20261111@kalender-automation.local
-DTSTAMP:20261117T193157Z
+DTSTAMP:20261201T203454Z
 DTSTART;TZID=Europe/Vienna:20261111T064500
 DTEND;TZID=Europe/Vienna:20261111T190000
 SUMMARY:SAT - Tour SK 2- TF - 06:45-19:00
@@ -274,7 +274,7 @@ DESCRIPTION:Person: Wieder D.\; Dienstkürzel: SAT\; Dienst: Tour SK 2- TF
 END:VEVENT
 BEGIN:VEVENT
 UID:wieder-d-20261112@kalender-automation.local
-DTSTAMP:20261117T193157Z
+DTSTAMP:20261201T203454Z
 DTSTART;TZID=Europe/Vienna:20261112T080000
 DTEND;TZID=Europe/Vienna:20261112T193000
 SUMMARY:B3T - Tour B3 - TF - 08:00-19:30
@@ -284,7 +284,7 @@ DESCRIPTION:Person: Wieder D.\; Dienstkürzel: B3T\; Dienst: Tour B3 - TF -
 END:VEVENT
 BEGIN:VEVENT
 UID:wieder-d-20261116@kalender-automation.local
-DTSTAMP:20261117T193157Z
+DTSTAMP:20261201T203454Z
 DTSTART;TZID=Europe/Vienna:20261116T103000
 DTEND;TZID=Europe/Vienna:20261116T193000
 SUMMARY:08T - Tour 8 - TF - 10:30 -19:30
@@ -294,7 +294,7 @@ DESCRIPTION:Person: Wieder D.\; Dienstkürzel: 08T\; Dienst: Tour 8 - TF -
 END:VEVENT
 BEGIN:VEVENT
 UID:wieder-d-20261117@kalender-automation.local
-DTSTAMP:20261117T193157Z
+DTSTAMP:20261201T203454Z
 DTSTART;TZID=Europe/Vienna:20261117T080000
 DTEND;TZID=Europe/Vienna:20261117T193000
 SUMMARY:15B - Tour 15 - BF - 08:00-19:30
@@ -304,7 +304,7 @@ DESCRIPTION:Person: Wieder D.\; Dienstkürzel: 15B\; Dienst: Tour 15 - BF -
 END:VEVENT
 BEGIN:VEVENT
 UID:wieder-d-20261118@kalender-automation.local
-DTSTAMP:20261117T193157Z
+DTSTAMP:20261201T203454Z
 DTSTART;TZID=Europe/Vienna:20261118T073000
 DTEND;TZID=Europe/Vienna:20261118T173000
 SUMMARY:T5T - Tour T5 - TF - 07:30-17:30
@@ -314,7 +314,7 @@ DESCRIPTION:Person: Wieder D.\; Dienstkürzel: T5T\; Dienst: Tour T5 - TF -
 END:VEVENT
 BEGIN:VEVENT
 UID:wieder-d-20261120@kalender-automation.local
-DTSTAMP:20261117T193157Z
+DTSTAMP:20261201T203454Z
 DTSTART;TZID=Europe/Vienna:20261120T070000
 DTEND;TZID=Europe/Vienna:20261120T190000
 SUMMARY:19B - Tour 19 - B - 07:00-19:00
@@ -324,7 +324,7 @@ DESCRIPTION:Person: Wieder D.\; Dienstkürzel: 19B\; Dienst: Tour 19 - B -
 END:VEVENT
 BEGIN:VEVENT
 UID:wieder-d-20261123@kalender-automation.local
-DTSTAMP:20261117T193157Z
+DTSTAMP:20261201T203454Z
 DTSTART;TZID=Europe/Vienna:20261123T080000
 DTEND;TZID=Europe/Vienna:20261123T193000
 SUMMARY:15B - Tour 15 - BF - 08:00-19:30
@@ -334,7 +334,7 @@ DESCRIPTION:Person: Wieder D.\; Dienstkürzel: 15B\; Dienst: Tour 15 - BF -
 END:VEVENT
 BEGIN:VEVENT
 UID:wieder-d-20261125@kalender-automation.local
-DTSTAMP:20261117T193157Z
+DTSTAMP:20261201T203454Z
 DTSTART;TZID=Europe/Vienna:20261125T080000
 DTEND;TZID=Europe/Vienna:20261125T193000
 SUMMARY:B3T - Tour B3 - TF - 08:00-19:30
@@ -344,7 +344,7 @@ DESCRIPTION:Person: Wieder D.\; Dienstkürzel: B3T\; Dienst: Tour B3 - TF -
 END:VEVENT
 BEGIN:VEVENT
 UID:wieder-d-20261126@kalender-automation.local
-DTSTAMP:20261117T193157Z
+DTSTAMP:20261201T203454Z
 DTSTART;TZID=Europe/Vienna:20261126T073000
 DTEND;TZID=Europe/Vienna:20261126T173000
 SUMMARY:T5T - Tour T5 - TF - 07:30-17:30
@@ -354,7 +354,7 @@ DESCRIPTION:Person: Wieder D.\; Dienstkürzel: T5T\; Dienst: Tour T5 - TF -
 END:VEVENT
 BEGIN:VEVENT
 UID:wieder-d-20261127@kalender-automation.local
-DTSTAMP:20261117T193157Z
+DTSTAMP:20261201T203454Z
 DTSTART;TZID=Europe/Vienna:20261127T080000
 DTEND;TZID=Europe/Vienna:20261127T193000
 SUMMARY:13B - Tour 13 - BF - 08:00-19:30
@@ -364,7 +364,7 @@ DESCRIPTION:Person: Wieder D.\; Dienstkürzel: 13B\; Dienst: Tour 13 - BF -
 END:VEVENT
 BEGIN:VEVENT
 UID:wieder-d-20261128@kalender-automation.local
-DTSTAMP:20261117T193157Z
+DTSTAMP:20261201T203454Z
 DTSTART;TZID=Europe/Vienna:20261128T113000
 DTEND;TZID=Europe/Vienna:20261128T193000
 SUMMARY:10B - Tour 10 - BF - 11:30-19:30
@@ -374,7 +374,7 @@ DESCRIPTION:Person: Wieder D.\; Dienstkürzel: 10B\; Dienst: Tour 10 - BF -
 END:VEVENT
 BEGIN:VEVENT
 UID:wieder-d-20261130@kalender-automation.local
-DTSTAMP:20261117T193157Z
+DTSTAMP:20261201T203454Z
 DTSTART;TZID=Europe/Vienna:20261130T070000
 DTEND;TZID=Europe/Vienna:20261130T190000
 SUMMARY:19B - Tour 19 - B - 07:00-19:00
@@ -384,192 +384,192 @@ DESCRIPTION:Person: Wieder D.\; Dienstkürzel: 19B\; Dienst: Tour 19 - B -
 END:VEVENT
 BEGIN:VEVENT
 UID:wieder-d-20261201@kalender-automation.local
-DTSTAMP:20261117T193157Z
+DTSTAMP:20261201T203454Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:U - Urlaub
 DESCRIPTION:Person: Wieder D.\; Dienstkürzel: U\; Dienst: Urlaub\; Quelle:
-  2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: keine weiteren erkan
+  2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: keine weiteren erkan
  nt\; Dauer: 8 Stunden\; Beginn laut Plan unbekannt
 END:VEVENT
 BEGIN:VEVENT
 UID:wieder-d-20261202@kalender-automation.local
-DTSTAMP:20261117T193157Z
+DTSTAMP:20261201T203454Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:U - Urlaub
 DESCRIPTION:Person: Wieder D.\; Dienstkürzel: U\; Dienst: Urlaub\; Quelle:
-  2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: keine weiteren erkan
+  2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: keine weiteren erkan
  nt\; Dauer: 8 Stunden\; Beginn laut Plan unbekannt
 END:VEVENT
 BEGIN:VEVENT
 UID:wieder-d-20261203@kalender-automation.local
-DTSTAMP:20261117T193157Z
+DTSTAMP:20261201T203454Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:U - Urlaub
 DESCRIPTION:Person: Wieder D.\; Dienstkürzel: U\; Dienst: Urlaub\; Quelle:
-  2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: keine weiteren erkan
+  2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: keine weiteren erkan
  nt\; Dauer: 8 Stunden\; Beginn laut Plan unbekannt
 END:VEVENT
 BEGIN:VEVENT
 UID:wieder-d-20261204@kalender-automation.local
-DTSTAMP:20261117T193157Z
+DTSTAMP:20261201T203454Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:U - Urlaub
 DESCRIPTION:Person: Wieder D.\; Dienstkürzel: U\; Dienst: Urlaub\; Quelle:
-  2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: keine weiteren erkan
+  2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: keine weiteren erkan
  nt\; Dauer: 8 Stunden\; Beginn laut Plan unbekannt
 END:VEVENT
 BEGIN:VEVENT
 UID:wieder-d-20261205@kalender-automation.local
-DTSTAMP:20261117T193157Z
+DTSTAMP:20261201T203454Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:U - Urlaub
 DESCRIPTION:Person: Wieder D.\; Dienstkürzel: U\; Dienst: Urlaub\; Quelle:
-  2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: keine weiteren erkan
+  2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: keine weiteren erkan
  nt\; Dauer: 8 Stunden\; Beginn laut Plan unbekannt
 END:VEVENT
 BEGIN:VEVENT
 UID:wieder-d-20261206@kalender-automation.local
-DTSTAMP:20261117T193157Z
+DTSTAMP:20261201T203454Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:U - Urlaub
 DESCRIPTION:Person: Wieder D.\; Dienstkürzel: U\; Dienst: Urlaub\; Quelle:
-  2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: keine weiteren erkan
+  2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: keine weiteren erkan
  nt\; Dauer: 8 Stunden\; Beginn laut Plan unbekannt
 END:VEVENT
 BEGIN:VEVENT
 UID:wieder-d-20261207@kalender-automation.local
-DTSTAMP:20261117T193157Z
+DTSTAMP:20261201T203454Z
 DTSTART;TZID=Europe/Vienna:20261207T070000
 DTEND;TZID=Europe/Vienna:20261207T190000
 SUMMARY:20T - Tour 20 - T - 07:00-19:00
 DESCRIPTION:Person: Wieder D.\; Dienstkürzel: 20T\; Dienst: Tour 20 - T - 
- 07:00-19:00\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder:
+ 07:00-19:00\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder:
   Dorfer L. (20F Rolle F)\, Schönbauer V. (20B Rolle B)
 END:VEVENT
 BEGIN:VEVENT
 UID:wieder-d-20261209@kalender-automation.local
-DTSTAMP:20261117T193157Z
+DTSTAMP:20261201T203454Z
 DTSTART;TZID=Europe/Vienna:20261209T070000
 DTEND;TZID=Europe/Vienna:20261209T180000
 SUMMARY:FD - Fahrdienstreserve
 DESCRIPTION:Person: Wieder D.\; Dienstkürzel: FD\; Dienst: Fahrdienstreser
- ve\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: keine we
+ ve\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: keine we
  iteren erkannt
 END:VEVENT
 BEGIN:VEVENT
 UID:wieder-d-20261211@kalender-automation.local
-DTSTAMP:20261117T193157Z
+DTSTAMP:20261201T203454Z
 DTSTART;TZID=Europe/Vienna:20261211T070000
 DTEND;TZID=Europe/Vienna:20261211T190000
 SUMMARY:20T - Tour 20 - T - 07:00-19:00
 DESCRIPTION:Person: Wieder D.\; Dienstkürzel: 20T\; Dienst: Tour 20 - T - 
- 07:00-19:00\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder:
+ 07:00-19:00\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder:
   Prehauser T. (20F Rolle F)
 END:VEVENT
 BEGIN:VEVENT
 UID:wieder-d-20261214@kalender-automation.local
-DTSTAMP:20261117T193157Z
+DTSTAMP:20261201T203454Z
 DTSTART;TZID=Europe/Vienna:20261214T070000
 DTEND;TZID=Europe/Vienna:20261214T180000
 SUMMARY:FD - Fahrdienstreserve
 DESCRIPTION:Person: Wieder D.\; Dienstkürzel: FD\; Dienst: Fahrdienstreser
- ve\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: keine we
+ ve\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: keine we
  iteren erkannt
 END:VEVENT
 BEGIN:VEVENT
 UID:wieder-d-20261215@kalender-automation.local
-DTSTAMP:20261117T193157Z
+DTSTAMP:20261201T203454Z
 DTSTART;TZID=Europe/Vienna:20261215T070000
 DTEND;TZID=Europe/Vienna:20261215T193000
 SUMMARY:17T - Tour 17 - TF - 07:00-19:30
 DESCRIPTION:Person: Wieder D.\; Dienstkürzel: 17T\; Dienst: Tour 17 - TF -
-  07:00-19:30\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder
+  07:00-19:30\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder
  : Eder P. (17B Rolle B)\, Kittl V. (17F Rolle F)
 END:VEVENT
 BEGIN:VEVENT
 UID:wieder-d-20261216@kalender-automation.local
-DTSTAMP:20261117T193157Z
+DTSTAMP:20261201T203454Z
 DTSTART;TZID=Europe/Vienna:20261216T070000
 DTEND;TZID=Europe/Vienna:20261216T190000
 SUMMARY:20T - Tour 20 - T - 07:00-19:00
 DESCRIPTION:Person: Wieder D.\; Dienstkürzel: 20T\; Dienst: Tour 20 - T - 
- 07:00-19:00\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder:
-  Dorfer L. (20F Rolle F)\, Mete O. (20B Rolle B)
+ 07:00-19:00\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder:
+  Dorfer L. (20F Rolle F)
 END:VEVENT
 BEGIN:VEVENT
 UID:wieder-d-20261218@kalender-automation.local
-DTSTAMP:20261117T193157Z
+DTSTAMP:20261201T203454Z
 DTSTART;TZID=Europe/Vienna:20261218T073000
 DTEND;TZID=Europe/Vienna:20261218T193000
 SUMMARY:R4B - RTW 4 - BF - 7:30-19:30
 DESCRIPTION:Person: Wieder D.\; Dienstkürzel: R4B\; Dienst: RTW 4 - BF - 7
- :30-19:30\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: S
+ :30-19:30\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: S
  teinacher M. (R4T Rolle T)\, Weisshuhn G. (R4F Rolle F)
 END:VEVENT
 BEGIN:VEVENT
 UID:wieder-d-20261219@kalender-automation.local
-DTSTAMP:20261117T193157Z
+DTSTAMP:20261201T203454Z
 DTSTART;TZID=Europe/Vienna:20261219T080000
 DTEND;TZID=Europe/Vienna:20261219T193000
 SUMMARY:14T - Tour 14- TF - 08:00-19:30
 DESCRIPTION:Person: Wieder D.\; Dienstkürzel: 14T\; Dienst: Tour 14- TF - 
- 08:00-19:30\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder:
+ 08:00-19:30\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder:
   Rebenich F. (14F Rolle F)\, Schmidbaur R. (14B Rolle B)
 END:VEVENT
 BEGIN:VEVENT
 UID:wieder-d-20261221@kalender-automation.local
-DTSTAMP:20261117T193157Z
+DTSTAMP:20261201T203454Z
 DTSTART;TZID=Europe/Vienna:20261221T073000
 DTEND;TZID=Europe/Vienna:20261221T190000
 SUMMARY:18T - Tour 18 - T - 07:30-19:00
 DESCRIPTION:Person: Wieder D.\; Dienstkürzel: 18T\; Dienst: Tour 18 - T - 
- 07:30-19:00\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder:
+ 07:30-19:00\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder:
   Göschl M. (18F Rolle F)\, Schönbauer V. (18B Rolle B)
 END:VEVENT
 BEGIN:VEVENT
 UID:wieder-d-20261222@kalender-automation.local
-DTSTAMP:20261117T193157Z
+DTSTAMP:20261201T203454Z
 DTSTART;TZID=Europe/Vienna:20261222T070000
 DTEND;TZID=Europe/Vienna:20261222T180000
 SUMMARY:FD - Fahrdienstreserve
 DESCRIPTION:Person: Wieder D.\; Dienstkürzel: FD\; Dienst: Fahrdienstreser
- ve\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: keine we
+ ve\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: keine we
  iteren erkannt
 END:VEVENT
 BEGIN:VEVENT
 UID:wieder-d-20261223@kalender-automation.local
-DTSTAMP:20261117T193157Z
+DTSTAMP:20261201T203454Z
 DTSTART;TZID=Europe/Vienna:20261223T080000
 DTEND;TZID=Europe/Vienna:20261223T193000
 SUMMARY:11T - Tour 11 - TF - 08:00-19:30
 DESCRIPTION:Person: Wieder D.\; Dienstkürzel: 11T\; Dienst: Tour 11 - TF -
-  08:00-19:30\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder
+  08:00-19:30\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder
  : Haritopoulos M. (11F Rolle F)
 END:VEVENT
 BEGIN:VEVENT
 UID:wieder-d-20261229@kalender-automation.local
-DTSTAMP:20261117T193157Z
+DTSTAMP:20261201T203454Z
 DTSTART;TZID=Europe/Vienna:20261229T070000
 DTEND;TZID=Europe/Vienna:20261229T190000
 SUMMARY:20T - Tour 20 - T - 07:00-19:00
 DESCRIPTION:Person: Wieder D.\; Dienstkürzel: 20T\; Dienst: Tour 20 - T - 
- 07:00-19:00\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder:
+ 07:00-19:00\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder:
   Rossi D. (20F Rolle F)
 END:VEVENT
 BEGIN:VEVENT
 UID:wieder-d-20261230@kalender-automation.local
-DTSTAMP:20261117T193157Z
+DTSTAMP:20261201T203454Z
 DTSTART;TZID=Europe/Vienna:20261230T070000
 DTEND;TZID=Europe/Vienna:20261230T190000
 SUMMARY:20T - Tour 20 - T - 07:00-19:00
 DESCRIPTION:Person: Wieder D.\; Dienstkürzel: 20T\; Dienst: Tour 20 - T - 
- 07:00-19:00\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder:
+ 07:00-19:00\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder:
   Prehauser T. (20F Rolle F)
 END:VEVENT
 END:VCALENDAR

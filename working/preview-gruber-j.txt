@@ -1,6 +1,6 @@
 Person: Gruber J.
 Quelle: Mehrere Dienstpläne
-Plan: 020RKT, Version: 1
+Plan: 020RKT, Version: 2
 Zeitraum: 01.10.2026–31.12.2026
 
 Termine:
@@ -49,11 +49,11 @@ Termine:
 04.12.2026  X    ganztägig; Beginn unbekannt  Wunschfrei
 05.12.2026  FD   07:00–18:00  Fahrdienstreserve
 07.12.2026  B3F  08:00–19:30  Tour B3 - Fahrer - 08:00-19:30
+08.12.2026  B1F  06:00–18:00  Tour B1 - Fahrer - 06:00-18:00
 09.12.2026  B3F  08:00–19:30  Tour B3 - Fahrer - 08:00-19:30
 10.12.2026  17F  07:00–19:00  Tour 17 - Fahrer - 07:00-19:00
 11.12.2026  T4F  07:00–17:30  Tour T4 - Fahrer - 07:00-17:30
 15.12.2026  18F  07:30–19:00  Tour 18 - Fahrer - 07:30-19:00
-16.12.2026  B2F  06:30–18:30  Tour B2 - Fahrer - 06:30-18:30
 17.12.2026  T2F  06:30–17:30  Tour T2 - Fahrer - 06:30-17:30
 18.12.2026  T2F  06:30–17:30  Tour T2 - Fahrer - 06:30-17:30
 21.12.2026  B2F  06:30–18:30  Tour B2 - Fahrer - 06:30-18:30

@@ -1,4 +1,208 @@
-Neue Termine: 0
-Geänderte Termine: 0
-Entfernte Termine: 0
-Unveränderte Termine: 60
+Neue Termine: 1
+Geänderte Termine: 20
+Entfernte Termine: 1
+Unveränderte Termine: 39
+
+NEU: gruber-j-20261208@kalender-automation.local
+
+GEÄNDERT: gruber-j-20261201@kalender-automation.local
+--- alt
++++ neu
+@@ -2,4 +2,4 @@
+ DTSTART;TZID=Europe/Vienna:20261201T080000
+ DTEND;TZID=Europe/Vienna:20261201T193000
+ SUMMARY:12F - Tour 12 - Fahrer - 08:00-19:30
+-DESCRIPTION:Person: Gruber J.\; Dienstkürzel: 12F\; Dienst: Tour 12 - Fahrer - 08:00-19:30\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: Schmidbaur R. (12B Rolle B)\, Werner P. (12T Rolle T)
++DESCRIPTION:Person: Gruber J.\; Dienstkürzel: 12F\; Dienst: Tour 12 - Fahrer - 08:00-19:30\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Schmidbaur R. (12B Rolle B)\, Werner P. (12T Rolle T)
+
+GEÄNDERT: gruber-j-20261202@kalender-automation.local
+--- alt
++++ neu
+@@ -2,4 +2,4 @@
+ DTSTART;TZID=Europe/Vienna:20261202T060000
+ DTEND;TZID=Europe/Vienna:20261202T180000
+ SUMMARY:B1F - Tour B1 - Fahrer - 06:00-18:00
+-DESCRIPTION:Person: Gruber J.\; Dienstkürzel: B1F\; Dienst: Tour B1 - Fahrer - 06:00-18:00\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: Wallner V. (B1B Rolle B)
++DESCRIPTION:Person: Gruber J.\; Dienstkürzel: B1F\; Dienst: Tour B1 - Fahrer - 06:00-18:00\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Wallner V. (B1B Rolle B)
+
+GEÄNDERT: gruber-j-20261203@kalender-automation.local
+--- alt
++++ neu
+@@ -2,4 +2,4 @@
+ DTSTART;TZID=Europe/Vienna:20261203T063000
+ DTEND;TZID=Europe/Vienna:20261203T183000
+ SUMMARY:B2F - Tour B2 - Fahrer - 06:30-18:30
+-DESCRIPTION:Person: Gruber J.\; Dienstkürzel: B2F\; Dienst: Tour B2 - Fahrer - 06:30-18:30\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: Obereder J. (B2T Rolle T)\, Putz J. (B2B Rolle B)
++DESCRIPTION:Person: Gruber J.\; Dienstkürzel: B2F\; Dienst: Tour B2 - Fahrer - 06:30-18:30\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Obereder J. (B2T Rolle T)\, Putz J. (B2B Rolle B)
+
+GEÄNDERT: gruber-j-20261204@kalender-automation.local
+--- alt
++++ neu
+@@ -2,4 +2,4 @@
+ DTSTART;VALUE=DATE:20261204
+ DTEND;VALUE=DATE:20261205
+ SUMMARY:X - Wunschfrei
+-DESCRIPTION:Person: Gruber J.\; Dienstkürzel: X\; Dienst: Wunschfrei\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: keine weiteren erkannt\; Dauer: 8 Stunden\; Beginn laut Plan unbekannt
++DESCRIPTION:Person: Gruber J.\; Dienstkürzel: X\; Dienst: Wunschfrei\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: keine weiteren erkannt\; Dauer: 8 Stunden\; Beginn laut Plan unbekannt
+
+GEÄNDERT: gruber-j-20261205@kalender-automation.local
+--- alt
++++ neu
+@@ -2,4 +2,4 @@
+ DTSTART;TZID=Europe/Vienna:20261205T070000
+ DTEND;TZID=Europe/Vienna:20261205T180000
+ SUMMARY:FD - Fahrdienstreserve
+-DESCRIPTION:Person: Gruber J.\; Dienstkürzel: FD\; Dienst: Fahrdienstreserve\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: keine weiteren erkannt
++DESCRIPTION:Person: Gruber J.\; Dienstkürzel: FD\; Dienst: Fahrdienstreserve\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: keine weiteren erkannt
+
+GEÄNDERT: gruber-j-20261207@kalender-automation.local
+--- alt
++++ neu
+@@ -2,4 +2,4 @@
+ DTSTART;TZID=Europe/Vienna:20261207T080000
+ DTEND;TZID=Europe/Vienna:20261207T193000
+ SUMMARY:B3F - Tour B3 - Fahrer - 08:00-19:30
+-DESCRIPTION:Person: Gruber J.\; Dienstkürzel: B3F\; Dienst: Tour B3 - Fahrer - 08:00-19:30\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: Seifter B. (B3T Rolle T)
++DESCRIPTION:Person: Gruber J.\; Dienstkürzel: B3F\; Dienst: Tour B3 - Fahrer - 08:00-19:30\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Seifter B. (B3T Rolle T)
+
+GEÄNDERT: gruber-j-20261209@kalender-automation.local
+--- alt
++++ neu
+@@ -2,4 +2,4 @@
+ DTSTART;TZID=Europe/Vienna:20261209T080000
+ DTEND;TZID=Europe/Vienna:20261209T193000
+ SUMMARY:B3F - Tour B3 - Fahrer - 08:00-19:30
+-DESCRIPTION:Person: Gruber J.\; Dienstkürzel: B3F\; Dienst: Tour B3 - Fahrer - 08:00-19:30\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: Schiefer L. (B3T Rolle T)
++DESCRIPTION:Person: Gruber J.\; Dienstkürzel: B3F\; Dienst: Tour B3 - Fahrer - 08:00-19:30\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Schiefer L. (B3T Rolle T)
+
+GEÄNDERT: gruber-j-20261210@kalender-automation.local
+--- alt
++++ neu
+@@ -2,4 +2,4 @@
+ DTSTART;TZID=Europe/Vienna:20261210T070000
+ DTEND;TZID=Europe/Vienna:20261210T190000
+ SUMMARY:17F - Tour 17 - Fahrer - 07:00-19:00
+-DESCRIPTION:Person: Gruber J.\; Dienstkürzel: 17F\; Dienst: Tour 17 - Fahrer - 07:00-19:00\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: Bucsits K. (17T Rolle T)
++DESCRIPTION:Person: Gruber J.\; Dienstkürzel: 17F\; Dienst: Tour 17 - Fahrer - 07:00-19:00\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Stegner I. (17T Rolle T)
+
+GEÄNDERT: gruber-j-20261211@kalender-automation.local
+--- alt
++++ neu
+@@ -2,4 +2,4 @@
+ DTSTART;TZID=Europe/Vienna:20261211T070000
+ DTEND;TZID=Europe/Vienna:20261211T173000
+ SUMMARY:T4F - Tour T4 - Fahrer - 07:00-17:30
+-DESCRIPTION:Person: Gruber J.\; Dienstkürzel: T4F\; Dienst: Tour T4 - Fahrer - 07:00-17:30\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: Depauly M. (T4T Rolle T)\, ZD FSJ Fahrer RS (T4F Rolle F)
++DESCRIPTION:Person: Gruber J.\; Dienstkürzel: T4F\; Dienst: Tour T4 - Fahrer - 07:00-17:30\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Depauly M. (T4T Rolle T)\, ZD FSJ Fahrer RS (T4F Rolle F)
+
+GEÄNDERT: gruber-j-20261215@kalender-automation.local
+--- alt
++++ neu
+@@ -2,4 +2,4 @@
+ DTSTART;TZID=Europe/Vienna:20261215T073000
+ DTEND;TZID=Europe/Vienna:20261215T190000
+ SUMMARY:18F - Tour 18 - Fahrer - 07:30-19:00
+-DESCRIPTION:Person: Gruber J.\; Dienstkürzel: 18F\; Dienst: Tour 18 - Fahrer - 07:30-19:00\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: Mete A. (18B Rolle B)\, Stockert T. (18T Rolle T)
++DESCRIPTION:Person: Gruber J.\; Dienstkürzel: 18F\; Dienst: Tour 18 - Fahrer - 07:30-19:00\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Mete A. (18B Rolle B)\, Stockert T. (18T Rolle T)
+
+GEÄNDERT: gruber-j-20261217@kalender-automation.local
+--- alt
++++ neu
+@@ -2,4 +2,4 @@
+ DTSTART;TZID=Europe/Vienna:20261217T063000
+ DTEND;TZID=Europe/Vienna:20261217T173000
+ SUMMARY:T2F - Tour T2 - Fahrer - 06:30-17:30
+-DESCRIPTION:Person: Gruber J.\; Dienstkürzel: T2F\; Dienst: Tour T2 - Fahrer - 06:30-17:30\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: Becher F. (T2T Rolle T)
++DESCRIPTION:Person: Gruber J.\; Dienstkürzel: T2F\; Dienst: Tour T2 - Fahrer - 06:30-17:30\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Becher F. (T2T Rolle T)
+
+GEÄNDERT: gruber-j-20261218@kalender-automation.local
+--- alt
++++ neu
+@@ -2,4 +2,4 @@
+ DTSTART;TZID=Europe/Vienna:20261218T063000
+ DTEND;TZID=Europe/Vienna:20261218T173000
+ SUMMARY:T2F - Tour T2 - Fahrer - 06:30-17:30
+-DESCRIPTION:Person: Gruber J.\; Dienstkürzel: T2F\; Dienst: Tour T2 - Fahrer - 06:30-17:30\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: Eder P. (T2B Rolle B)\, Prenninger J. (T2T Rolle T)
++DESCRIPTION:Person: Gruber J.\; Dienstkürzel: T2F\; Dienst: Tour T2 - Fahrer - 06:30-17:30\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Eder P. (T2B Rolle B)\, Prenninger J. (T2T Rolle T)
+
+GEÄNDERT: gruber-j-20261221@kalender-automation.local
+--- alt
++++ neu
+@@ -2,4 +2,4 @@
+ DTSTART;TZID=Europe/Vienna:20261221T063000
+ DTEND;TZID=Europe/Vienna:20261221T183000
+ SUMMARY:B2F - Tour B2 - Fahrer - 06:30-18:30
+-DESCRIPTION:Person: Gruber J.\; Dienstkürzel: B2F\; Dienst: Tour B2 - Fahrer - 06:30-18:30\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: Gruber M. (B2B Rolle B)\, Irnleitner R. (B2T Rolle T)
++DESCRIPTION:Person: Gruber J.\; Dienstkürzel: B2F\; Dienst: Tour B2 - Fahrer - 06:30-18:30\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Gruber M. (B2B Rolle B)\, Irnleitner R. (B2T Rolle T)
+
+GEÄNDERT: gruber-j-20261222@kalender-automation.local
+--- alt
++++ neu
+@@ -2,4 +2,4 @@
+ DTSTART;TZID=Europe/Vienna:20261222T080000
+ DTEND;TZID=Europe/Vienna:20261222T190000
+ SUMMARY:14F - Tour 14 - Fahrer - 08:00-19:00
+-DESCRIPTION:Person: Gruber J.\; Dienstkürzel: 14F\; Dienst: Tour 14 - Fahrer - 08:00-19:00\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: Gatti S. (14B Rolle B)\, Spöcklberger E. (14T Rolle T)
++DESCRIPTION:Person: Gruber J.\; Dienstkürzel: 14F\; Dienst: Tour 14 - Fahrer - 08:00-19:00\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Gatti S. (14B Rolle B)\, Spöcklberger E. (14T Rolle T)
+
+GEÄNDERT: gruber-j-20261223@kalender-automation.local
+--- alt
++++ neu
+@@ -2,4 +2,4 @@
+ DTSTART;TZID=Europe/Vienna:20261223T080000
+ DTEND;TZID=Europe/Vienna:20261223T193000
+ SUMMARY:13F - Tour 13 - Fahrer - 08:00-19:30
+-DESCRIPTION:Person: Gruber J.\; Dienstkürzel: 13F\; Dienst: Tour 13 - Fahrer - 08:00-19:30\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: Prenninger J. (13B Rolle B)\, Tischler M. (13T Rolle T)
++DESCRIPTION:Person: Gruber J.\; Dienstkürzel: 13F\; Dienst: Tour 13 - Fahrer - 08:00-19:30\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Prenninger J. (13B Rolle B)\, Tischler M. (13T Rolle T)
+
+GEÄNDERT: gruber-j-20261224@kalender-automation.local
+--- alt
++++ neu
+@@ -2,4 +2,4 @@
+ DTSTART;TZID=Europe/Vienna:20261224T063000
+ DTEND;TZID=Europe/Vienna:20261224T183000
+ SUMMARY:B2F - Tour B2 - Fahrer - 06:30-18:30
+-DESCRIPTION:Person: Gruber J.\; Dienstkürzel: B2F\; Dienst: Tour B2 - Fahrer - 06:30-18:30\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: Obereder J. (B2T Rolle T)\, Yasikoff F. (B2B Rolle B)
++DESCRIPTION:Person: Gruber J.\; Dienstkürzel: B2F\; Dienst: Tour B2 - Fahrer - 06:30-18:30\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Obereder J. (B2T Rolle T)\, Yasikoff F. (B2B Rolle B)
+
+GEÄNDERT: gruber-j-20261228@kalender-automation.local
+--- alt
++++ neu
+@@ -2,4 +2,4 @@
+ DTSTART;TZID=Europe/Vienna:20261228T063000
+ DTEND;TZID=Europe/Vienna:20261228T183000
+ SUMMARY:B2F - Tour B2 - Fahrer - 06:30-18:30
+-DESCRIPTION:Person: Gruber J.\; Dienstkürzel: B2F\; Dienst: Tour B2 - Fahrer - 06:30-18:30\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: Schiefer L. (B2T Rolle T)\, Seifter B. (B2B Rolle B)\, ZD FSJ Fahrer RS (B2F Rolle F)
++DESCRIPTION:Person: Gruber J.\; Dienstkürzel: B2F\; Dienst: Tour B2 - Fahrer - 06:30-18:30\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Schiefer L. (B2T Rolle T)\, Seifter B. (B2B Rolle B)\, ZD FSJ Fahrer RS (B2F Rolle F)
+
+GEÄNDERT: gruber-j-20261229@kalender-automation.local
+--- alt
++++ neu
+@@ -2,4 +2,4 @@
+ DTSTART;TZID=Europe/Vienna:20261229T070000
+ DTEND;TZID=Europe/Vienna:20261229T190000
+ SUMMARY:17F - Tour 17 - Fahrer - 07:00-19:00
+-DESCRIPTION:Person: Gruber J.\; Dienstkürzel: 17F\; Dienst: Tour 17 - Fahrer - 07:00-19:00\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: Becher F. (17B Rolle B)\, Köse Z. (17T Rolle T)
++DESCRIPTION:Person: Gruber J.\; Dienstkürzel: 17F\; Dienst: Tour 17 - Fahrer - 07:00-19:00\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Becher F. (17B Rolle B)\, Köse Z. (17T Rolle T)
+
+GEÄNDERT: gruber-j-20261230@kalender-automation.local
+--- alt
++++ neu
+@@ -2,4 +2,4 @@
+ DTSTART;VALUE=DATE:20261230
+ DTEND;VALUE=DATE:20261231
+ SUMMARY:XR - Wunschfrei
+-DESCRIPTION:Person: Gruber J.\; Dienstkürzel: XR\; Dienst: Wunschfrei\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: keine weiteren erkannt\; Dauer: 8 Stunden\; Beginn laut Plan unbekannt
++DESCRIPTION:Person: Gruber J.\; Dienstkürzel: XR\; Dienst: Wunschfrei\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: keine weiteren erkannt\; Dauer: 8 Stunden\; Beginn laut Plan unbekannt
+
+GEÄNDERT: gruber-j-20261231@kalender-automation.local
+--- alt
++++ neu
+@@ -2,4 +2,4 @@
+ DTSTART;VALUE=DATE:20261231
+ DTEND;VALUE=DATE:20270101
+ SUMMARY:XR - Wunschfrei
+-DESCRIPTION:Person: Gruber J.\; Dienstkürzel: XR\; Dienst: Wunschfrei\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: keine weiteren erkannt\; Dauer: 8 Stunden\; Beginn laut Plan unbekannt
++DESCRIPTION:Person: Gruber J.\; Dienstkürzel: XR\; Dienst: Wunschfrei\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: keine weiteren erkannt\; Dauer: 8 Stunden\; Beginn laut Plan unbekannt
+
+ENTFERNT: gruber-j-20261216@kalender-automation.local
