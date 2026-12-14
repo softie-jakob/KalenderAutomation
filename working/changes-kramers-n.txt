@@ -1,7 +1,51 @@
-Neue Termine: 0
+Neue Termine: 22
 Geänderte Termine: 21
 Entfernte Termine: 0
 Unveränderte Termine: 40
+
+NEU: kramers-n-20270102@kalender-automation.local
+
+NEU: kramers-n-20270104@kalender-automation.local
+
+NEU: kramers-n-20270105@kalender-automation.local
+
+NEU: kramers-n-20270107@kalender-automation.local
+
+NEU: kramers-n-20270108@kalender-automation.local
+
+NEU: kramers-n-20270109@kalender-automation.local
+
+NEU: kramers-n-20270111@kalender-automation.local
+
+NEU: kramers-n-20270112@kalender-automation.local
+
+NEU: kramers-n-20270113@kalender-automation.local
+
+NEU: kramers-n-20270114@kalender-automation.local
+
+NEU: kramers-n-20270116@kalender-automation.local
+
+NEU: kramers-n-20270118@kalender-automation.local
+
+NEU: kramers-n-20270120@kalender-automation.local
+
+NEU: kramers-n-20270121@kalender-automation.local
+
+NEU: kramers-n-20270122@kalender-automation.local
+
+NEU: kramers-n-20270123@kalender-automation.local
+
+NEU: kramers-n-20270125@kalender-automation.local
+
+NEU: kramers-n-20270126@kalender-automation.local
+
+NEU: kramers-n-20270127@kalender-automation.local
+
+NEU: kramers-n-20270128@kalender-automation.local
+
+NEU: kramers-n-20270129@kalender-automation.local
+
+NEU: kramers-n-20270130@kalender-automation.local
 
 GEÄNDERT: kramers-n-20261201@kalender-automation.local
 --- alt
@@ -10,8 +54,8 @@ GEÄNDERT: kramers-n-20261201@kalender-automation.local
  DTSTART;TZID=Europe/Vienna:20261201T073000
  DTEND;TZID=Europe/Vienna:20261201T190000
  SUMMARY:18F - Tour 18 - Fahrer - 07:30-19:00
--DESCRIPTION:Person: Kramers N.\; Dienstkürzel: 18F\; Dienst: Tour 18 - Fahrer - 07:30-19:00\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: Jäger K. (18T Rolle T)\, Prenninger J. (18B Rolle B)
-+DESCRIPTION:Person: Kramers N.\; Dienstkürzel: 18F\; Dienst: Tour 18 - Fahrer - 07:30-19:00\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Jäger K. (18T Rolle T)\, Prenninger J. (18B Rolle B)
+-DESCRIPTION:Person: Kramers N.\; Dienstkürzel: 18F\; Dienst: Tour 18 - Fahrer - 07:30-19:00\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Jäger K. (18T Rolle T)\, Prenninger J. (18B Rolle B)
++DESCRIPTION:Person: Kramers N.\; Dienstkürzel: 18F\; Dienst: Tour 18 - Fahrer - 07:30-19:00\; Quelle: 2612 V3.pdf\; Planversion: 3\; Besatzungsmitglieder: Jäger K. (18T Rolle T)\, Prenninger J. (18B Rolle B)
 
 GEÄNDERT: kramers-n-20261202@kalender-automation.local
 --- alt
@@ -20,8 +64,8 @@ GEÄNDERT: kramers-n-20261202@kalender-automation.local
  DTSTART;TZID=Europe/Vienna:20261202T063000
  DTEND;TZID=Europe/Vienna:20261202T173000
  SUMMARY:T1F - Tour T1 - Fahrer - 06:30-17:30
--DESCRIPTION:Person: Kramers N.\; Dienstkürzel: T1F\; Dienst: Tour T1 - Fahrer - 06:30-17:30\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: Becher F. (T1T Rolle T)
-+DESCRIPTION:Person: Kramers N.\; Dienstkürzel: T1F\; Dienst: Tour T1 - Fahrer - 06:30-17:30\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Becher F. (T1T Rolle T)
+-DESCRIPTION:Person: Kramers N.\; Dienstkürzel: T1F\; Dienst: Tour T1 - Fahrer - 06:30-17:30\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Becher F. (T1T Rolle T)
++DESCRIPTION:Person: Kramers N.\; Dienstkürzel: T1F\; Dienst: Tour T1 - Fahrer - 06:30-17:30\; Quelle: 2612 V3.pdf\; Planversion: 3\; Besatzungsmitglieder: Becher F. (T1T Rolle T)\, Kroißl M. (T1B Rolle B)
 
 GEÄNDERT: kramers-n-20261203@kalender-automation.local
 --- alt
@@ -30,8 +74,8 @@ GEÄNDERT: kramers-n-20261203@kalender-automation.local
  DTSTART;TZID=Europe/Vienna:20261203T070000
  DTEND;TZID=Europe/Vienna:20261203T190000
  SUMMARY:17F - Tour 17 - Fahrer - 07:00-19:00
--DESCRIPTION:Person: Kramers N.\; Dienstkürzel: 17F\; Dienst: Tour 17 - Fahrer - 07:00-19:00\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: Becher F. (17B Rolle B)\, Oberascher F. (17T Rolle T)
-+DESCRIPTION:Person: Kramers N.\; Dienstkürzel: 17F\; Dienst: Tour 17 - Fahrer - 07:00-19:00\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Becher F. (17B Rolle B)\, Oberascher F. (17T Rolle T)
+-DESCRIPTION:Person: Kramers N.\; Dienstkürzel: 17F\; Dienst: Tour 17 - Fahrer - 07:00-19:00\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Becher F. (17B Rolle B)\, Oberascher F. (17T Rolle T)
++DESCRIPTION:Person: Kramers N.\; Dienstkürzel: 17F\; Dienst: Tour 17 - Fahrer - 07:00-19:00\; Quelle: 2612 V3.pdf\; Planversion: 3\; Besatzungsmitglieder: Becher F. (17B Rolle B)\, Oberascher F. (17T Rolle T)
 
 GEÄNDERT: kramers-n-20261207@kalender-automation.local
 --- alt
@@ -40,8 +84,8 @@ GEÄNDERT: kramers-n-20261207@kalender-automation.local
  DTSTART;TZID=Europe/Vienna:20261207T073000
  DTEND;TZID=Europe/Vienna:20261207T173000
  SUMMARY:T5F - Tour T5 - Fahrer - 07:30-17:30
--DESCRIPTION:Person: Kramers N.\; Dienstkürzel: T5F\; Dienst: Tour T5 - Fahrer - 07:30-17:30\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: Depauly M. (T5T Rolle T)
-+DESCRIPTION:Person: Kramers N.\; Dienstkürzel: T5F\; Dienst: Tour T5 - Fahrer - 07:30-17:30\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Depauly M. (T5T Rolle T)
+-DESCRIPTION:Person: Kramers N.\; Dienstkürzel: T5F\; Dienst: Tour T5 - Fahrer - 07:30-17:30\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Depauly M. (T5T Rolle T)
++DESCRIPTION:Person: Kramers N.\; Dienstkürzel: T5F\; Dienst: Tour T5 - Fahrer - 07:30-17:30\; Quelle: 2612 V3.pdf\; Planversion: 3\; Besatzungsmitglieder: Depauly M. (T5T Rolle T)
 
 GEÄNDERT: kramers-n-20261209@kalender-automation.local
 --- alt
@@ -50,8 +94,8 @@ GEÄNDERT: kramers-n-20261209@kalender-automation.local
  DTSTART;TZID=Europe/Vienna:20261209T073000
  DTEND;TZID=Europe/Vienna:20261209T190000
  SUMMARY:18F - Tour 18 - Fahrer - 07:30-19:00
--DESCRIPTION:Person: Kramers N.\; Dienstkürzel: 18F\; Dienst: Tour 18 - Fahrer - 07:30-19:00\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: Gerke D. (18T Rolle T)\, Schönbauer V. (18B Rolle B)
-+DESCRIPTION:Person: Kramers N.\; Dienstkürzel: 18F\; Dienst: Tour 18 - Fahrer - 07:30-19:00\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Gerke D. (18T Rolle T)\, Schönbauer V. (18B Rolle B)
+-DESCRIPTION:Person: Kramers N.\; Dienstkürzel: 18F\; Dienst: Tour 18 - Fahrer - 07:30-19:00\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Gerke D. (18T Rolle T)\, Schönbauer V. (18B Rolle B)
++DESCRIPTION:Person: Kramers N.\; Dienstkürzel: 18F\; Dienst: Tour 18 - Fahrer - 07:30-19:00\; Quelle: 2612 V3.pdf\; Planversion: 3\; Besatzungsmitglieder: Gerke D. (18T Rolle T)\, Schönbauer V. (18B Rolle B)
 
 GEÄNDERT: kramers-n-20261210@kalender-automation.local
 --- alt
@@ -60,8 +104,8 @@ GEÄNDERT: kramers-n-20261210@kalender-automation.local
  DTSTART;TZID=Europe/Vienna:20261210T080000
  DTEND;TZID=Europe/Vienna:20261210T193000
  SUMMARY:13F - Tour 13 - Fahrer - 08:00-19:30
--DESCRIPTION:Person: Kramers N.\; Dienstkürzel: 13F\; Dienst: Tour 13 - Fahrer - 08:00-19:30\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: Fleckl L. (13B Rolle B)\, Stockert T. (13T Rolle T)
-+DESCRIPTION:Person: Kramers N.\; Dienstkürzel: 13F\; Dienst: Tour 13 - Fahrer - 08:00-19:30\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Fleckl L. (13B Rolle B)\, Stockert T. (13T Rolle T)
+-DESCRIPTION:Person: Kramers N.\; Dienstkürzel: 13F\; Dienst: Tour 13 - Fahrer - 08:00-19:30\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Fleckl L. (13B Rolle B)\, Stockert T. (13T Rolle T)
++DESCRIPTION:Person: Kramers N.\; Dienstkürzel: 13F\; Dienst: Tour 13 - Fahrer - 08:00-19:30\; Quelle: 2612 V3.pdf\; Planversion: 3\; Besatzungsmitglieder: Fleckl L. (13B Rolle B)\, Stockert T. (13T Rolle T)
 
 GEÄNDERT: kramers-n-20261211@kalender-automation.local
 --- alt
@@ -70,8 +114,8 @@ GEÄNDERT: kramers-n-20261211@kalender-automation.local
  DTSTART;TZID=Europe/Vienna:20261211T073000
  DTEND;TZID=Europe/Vienna:20261211T173000
  SUMMARY:T6F - Tour T6 - Fahrer - 07:30-17:30
--DESCRIPTION:Person: Kramers N.\; Dienstkürzel: T6F\; Dienst: Tour T6 - Fahrer - 07:30-17:30\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: Kahwati E. (T6T Rolle T)\, Schneckenleit.F (T6B Rolle B)
-+DESCRIPTION:Person: Kramers N.\; Dienstkürzel: T6F\; Dienst: Tour T6 - Fahrer - 07:30-17:30\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Kahwati E. (T6T Rolle T)\, Schneckenleit.F (T6B Rolle B)
+-DESCRIPTION:Person: Kramers N.\; Dienstkürzel: T6F\; Dienst: Tour T6 - Fahrer - 07:30-17:30\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Kahwati E. (T6T Rolle T)\, Schneckenleit.F (T6B Rolle B)
++DESCRIPTION:Person: Kramers N.\; Dienstkürzel: T6F\; Dienst: Tour T6 - Fahrer - 07:30-17:30\; Quelle: 2612 V3.pdf\; Planversion: 3\; Besatzungsmitglieder: Kahwati E. (T6T Rolle T)\, Orth M. (T6B Rolle B)
 
 GEÄNDERT: kramers-n-20261212@kalender-automation.local
 --- alt
@@ -80,8 +124,8 @@ GEÄNDERT: kramers-n-20261212@kalender-automation.local
  DTSTART;TZID=Europe/Vienna:20261212T103000
  DTEND;TZID=Europe/Vienna:20261212T193000
  SUMMARY:08F - Tour 8 - Fahrer - 10:30 -19:30
--DESCRIPTION:Person: Kramers N.\; Dienstkürzel: 08F\; Dienst: Tour 8 - Fahrer - 10:30 -19:30\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: Becher F. (08B Rolle B)\, Jäger K. (08T Rolle T)
-+DESCRIPTION:Person: Kramers N.\; Dienstkürzel: 08F\; Dienst: Tour 8 - Fahrer - 10:30 -19:30\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Becher F. (08B Rolle B)\, Jäger K. (08T Rolle T)
+-DESCRIPTION:Person: Kramers N.\; Dienstkürzel: 08F\; Dienst: Tour 8 - Fahrer - 10:30 -19:30\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Becher F. (08B Rolle B)\, Jäger K. (08T Rolle T)
++DESCRIPTION:Person: Kramers N.\; Dienstkürzel: 08F\; Dienst: Tour 8 - Fahrer - 10:30 -19:30\; Quelle: 2612 V3.pdf\; Planversion: 3\; Besatzungsmitglieder: Becher F. (08B Rolle B)\, Jäger K. (08T Rolle T)
 
 GEÄNDERT: kramers-n-20261215@kalender-automation.local
 --- alt
@@ -90,8 +134,8 @@ GEÄNDERT: kramers-n-20261215@kalender-automation.local
  DTSTART;TZID=Europe/Vienna:20261215T063000
  DTEND;TZID=Europe/Vienna:20261215T173000
  SUMMARY:T2F - Tour T2 - Fahrer - 06:30-17:30
--DESCRIPTION:Person: Kramers N.\; Dienstkürzel: T2F\; Dienst: Tour T2 - Fahrer - 06:30-17:30\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: Haritopoulos M. (T2T Rolle T)
-+DESCRIPTION:Person: Kramers N.\; Dienstkürzel: T2F\; Dienst: Tour T2 - Fahrer - 06:30-17:30\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Haritopoulos M. (T2T Rolle T)
+-DESCRIPTION:Person: Kramers N.\; Dienstkürzel: T2F\; Dienst: Tour T2 - Fahrer - 06:30-17:30\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Haritopoulos M. (T2T Rolle T)
++DESCRIPTION:Person: Kramers N.\; Dienstkürzel: T2F\; Dienst: Tour T2 - Fahrer - 06:30-17:30\; Quelle: 2612 V3.pdf\; Planversion: 3\; Besatzungsmitglieder: Haritopoulos M. (T2T Rolle T)
 
 GEÄNDERT: kramers-n-20261216@kalender-automation.local
 --- alt
@@ -100,8 +144,8 @@ GEÄNDERT: kramers-n-20261216@kalender-automation.local
  DTSTART;TZID=Europe/Vienna:20261216T070000
  DTEND;TZID=Europe/Vienna:20261216T190000
  SUMMARY:17F - Tour 17 - Fahrer - 07:00-19:00
--DESCRIPTION:Person: Kramers N.\; Dienstkürzel: 17F\; Dienst: Tour 17 - Fahrer - 07:00-19:00\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: Schreiner P. (17T Rolle T)\, Tomas G. (17B Rolle B)\, ZD FSJ Fahrer RS (17F Rolle F)
-+DESCRIPTION:Person: Kramers N.\; Dienstkürzel: 17F\; Dienst: Tour 17 - Fahrer - 07:00-19:00\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Schreiner P. (17T Rolle T)\, Tomas G. (17B Rolle B)\, ZD FSJ Fahrer RS (17F Rolle F)
+-DESCRIPTION:Person: Kramers N.\; Dienstkürzel: 17F\; Dienst: Tour 17 - Fahrer - 07:00-19:00\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Schreiner P. (17T Rolle T)\, Tomas G. (17B Rolle B)\, ZD FSJ Fahrer RS (17F Rolle F)
++DESCRIPTION:Person: Kramers N.\; Dienstkürzel: 17F\; Dienst: Tour 17 - Fahrer - 07:00-19:00\; Quelle: 2612 V3.pdf\; Planversion: 3\; Besatzungsmitglieder: Schreiner P. (17T Rolle T)\, Tomas G. (17B Rolle B)
 
 GEÄNDERT: kramers-n-20261217@kalender-automation.local
 --- alt
@@ -110,8 +154,8 @@ GEÄNDERT: kramers-n-20261217@kalender-automation.local
  DTSTART;TZID=Europe/Vienna:20261217T063000
  DTEND;TZID=Europe/Vienna:20261217T173000
  SUMMARY:T1F - Tour T1 - Fahrer - 06:30-17:30
--DESCRIPTION:Person: Kramers N.\; Dienstkürzel: T1F\; Dienst: Tour T1 - Fahrer - 06:30-17:30\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: Müller K. (T1T Rolle T)
-+DESCRIPTION:Person: Kramers N.\; Dienstkürzel: T1F\; Dienst: Tour T1 - Fahrer - 06:30-17:30\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Müller K. (T1T Rolle T)
+-DESCRIPTION:Person: Kramers N.\; Dienstkürzel: T1F\; Dienst: Tour T1 - Fahrer - 06:30-17:30\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Müller K. (T1T Rolle T)
++DESCRIPTION:Person: Kramers N.\; Dienstkürzel: T1F\; Dienst: Tour T1 - Fahrer - 06:30-17:30\; Quelle: 2612 V3.pdf\; Planversion: 3\; Besatzungsmitglieder: Müller K. (T1T Rolle T)
 
 GEÄNDERT: kramers-n-20261218@kalender-automation.local
 --- alt
@@ -120,8 +164,8 @@ GEÄNDERT: kramers-n-20261218@kalender-automation.local
  DTSTART;VALUE=DATE:20261218
  DTEND;VALUE=DATE:20261219
  SUMMARY:03F - Unbekanntes Dienstkürzel
--DESCRIPTION:Person: Kramers N.\; Dienstkürzel: 03F\; Dienst: Unbekanntes Dienstkürzel\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: Bahr I. (03T Rolle T)\; Dauer: 8 Stunden\; Beginn laut Plan unbekannt
-+DESCRIPTION:Person: Kramers N.\; Dienstkürzel: 03F\; Dienst: Unbekanntes Dienstkürzel\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Bahr I. (03T Rolle T)\; Dauer: 8 Stunden\; Beginn laut Plan unbekannt
+-DESCRIPTION:Person: Kramers N.\; Dienstkürzel: 03F\; Dienst: Unbekanntes Dienstkürzel\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Bahr I. (03T Rolle T)\; Dauer: 8 Stunden\; Beginn laut Plan unbekannt
++DESCRIPTION:Person: Kramers N.\; Dienstkürzel: 03F\; Dienst: Unbekanntes Dienstkürzel\; Quelle: 2612 V3.pdf\; Planversion: 3\; Besatzungsmitglieder: Bahr I. (03T Rolle T)\; Dauer: 8 Stunden\; Beginn laut Plan unbekannt
 
 GEÄNDERT: kramers-n-20261221@kalender-automation.local
 --- alt
@@ -130,8 +174,8 @@ GEÄNDERT: kramers-n-20261221@kalender-automation.local
  DTSTART;VALUE=DATE:20261221
  DTEND;VALUE=DATE:20261222
  SUMMARY:03F - Unbekanntes Dienstkürzel
--DESCRIPTION:Person: Kramers N.\; Dienstkürzel: 03F\; Dienst: Unbekanntes Dienstkürzel\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: Ehrenreich D. (03T Rolle T)\, Pichler M. (03B Rolle B)\; Dauer: 8 Stunden\; Beginn laut Plan unbekannt
-+DESCRIPTION:Person: Kramers N.\; Dienstkürzel: 03F\; Dienst: Unbekanntes Dienstkürzel\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Ehrenreich D. (03T Rolle T)\, Pichler M. (03B Rolle B)\; Dauer: 8 Stunden\; Beginn laut Plan unbekannt
+-DESCRIPTION:Person: Kramers N.\; Dienstkürzel: 03F\; Dienst: Unbekanntes Dienstkürzel\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Ehrenreich D. (03T Rolle T)\, Pichler M. (03B Rolle B)\; Dauer: 8 Stunden\; Beginn laut Plan unbekannt
++DESCRIPTION:Person: Kramers N.\; Dienstkürzel: 03F\; Dienst: Unbekanntes Dienstkürzel\; Quelle: 2612 V3.pdf\; Planversion: 3\; Besatzungsmitglieder: Ehrenreich D. (03T Rolle T)\, Pichler M. (03B Rolle B)\; Dauer: 8 Stunden\; Beginn laut Plan unbekannt
 
 GEÄNDERT: kramers-n-20261222@kalender-automation.local
 --- alt
@@ -140,8 +184,8 @@ GEÄNDERT: kramers-n-20261222@kalender-automation.local
  DTSTART;TZID=Europe/Vienna:20261222T063000
  DTEND;TZID=Europe/Vienna:20261222T173000
  SUMMARY:T3F - Tour T3 - Fahrer - 06:30-17:30
--DESCRIPTION:Person: Kramers N.\; Dienstkürzel: T3F\; Dienst: Tour T3 - Fahrer - 06:30-17:30\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: Fleckl L. (T3T Rolle T)\, ZD FSJ (T3F Rolle F)
-+DESCRIPTION:Person: Kramers N.\; Dienstkürzel: T3F\; Dienst: Tour T3 - Fahrer - 06:30-17:30\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Fleckl L. (T3T Rolle T)\, ZD FSJ (T3F Rolle F)
+-DESCRIPTION:Person: Kramers N.\; Dienstkürzel: T3F\; Dienst: Tour T3 - Fahrer - 06:30-17:30\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Fleckl L. (T3T Rolle T)\, ZD FSJ (T3F Rolle F)
++DESCRIPTION:Person: Kramers N.\; Dienstkürzel: T3F\; Dienst: Tour T3 - Fahrer - 06:30-17:30\; Quelle: 2612 V3.pdf\; Planversion: 3\; Besatzungsmitglieder: Fleckl L. (T3T Rolle T)\, ZD FSJ (T3F Rolle F)
 
 GEÄNDERT: kramers-n-20261223@kalender-automation.local
 --- alt
@@ -150,8 +194,8 @@ GEÄNDERT: kramers-n-20261223@kalender-automation.local
  DTSTART;VALUE=DATE:20261223
  DTEND;VALUE=DATE:20261224
  SUMMARY:X - Wunschfrei
--DESCRIPTION:Person: Kramers N.\; Dienstkürzel: X\; Dienst: Wunschfrei\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: keine weiteren erkannt\; Dauer: 8 Stunden\; Beginn laut Plan unbekannt
-+DESCRIPTION:Person: Kramers N.\; Dienstkürzel: X\; Dienst: Wunschfrei\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: keine weiteren erkannt\; Dauer: 8 Stunden\; Beginn laut Plan unbekannt
+-DESCRIPTION:Person: Kramers N.\; Dienstkürzel: X\; Dienst: Wunschfrei\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: keine weiteren erkannt\; Dauer: 8 Stunden\; Beginn laut Plan unbekannt
++DESCRIPTION:Person: Kramers N.\; Dienstkürzel: X\; Dienst: Wunschfrei\; Quelle: 2612 V3.pdf\; Planversion: 3\; Besatzungsmitglieder: keine weiteren erkannt\; Dauer: 8 Stunden\; Beginn laut Plan unbekannt
 
 GEÄNDERT: kramers-n-20261224@kalender-automation.local
 --- alt
@@ -160,8 +204,8 @@ GEÄNDERT: kramers-n-20261224@kalender-automation.local
  DTSTART;VALUE=DATE:20261224
  DTEND;VALUE=DATE:20261225
  SUMMARY:X - Wunschfrei
--DESCRIPTION:Person: Kramers N.\; Dienstkürzel: X\; Dienst: Wunschfrei\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: keine weiteren erkannt\; Dauer: 8 Stunden\; Beginn laut Plan unbekannt
-+DESCRIPTION:Person: Kramers N.\; Dienstkürzel: X\; Dienst: Wunschfrei\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: keine weiteren erkannt\; Dauer: 8 Stunden\; Beginn laut Plan unbekannt
+-DESCRIPTION:Person: Kramers N.\; Dienstkürzel: X\; Dienst: Wunschfrei\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: keine weiteren erkannt\; Dauer: 8 Stunden\; Beginn laut Plan unbekannt
++DESCRIPTION:Person: Kramers N.\; Dienstkürzel: X\; Dienst: Wunschfrei\; Quelle: 2612 V3.pdf\; Planversion: 3\; Besatzungsmitglieder: keine weiteren erkannt\; Dauer: 8 Stunden\; Beginn laut Plan unbekannt
 
 GEÄNDERT: kramers-n-20261225@kalender-automation.local
 --- alt
@@ -170,8 +214,8 @@ GEÄNDERT: kramers-n-20261225@kalender-automation.local
  DTSTART;TZID=Europe/Vienna:20261225T060000
  DTEND;TZID=Europe/Vienna:20261225T180000
  SUMMARY:B1F - Tour B1 - Fahrer - 06:00-18:00
--DESCRIPTION:Person: Kramers N.\; Dienstkürzel: B1F\; Dienst: Tour B1 - Fahrer - 06:00-18:00\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: Pendl F. (B1B Rolle B)\, Poosch T. (B1T Rolle T)
-+DESCRIPTION:Person: Kramers N.\; Dienstkürzel: B1F\; Dienst: Tour B1 - Fahrer - 06:00-18:00\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Pendl F. (B1B Rolle B)\, Poosch T. (B1T Rolle T)
+-DESCRIPTION:Person: Kramers N.\; Dienstkürzel: B1F\; Dienst: Tour B1 - Fahrer - 06:00-18:00\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Pendl F. (B1B Rolle B)\, Poosch T. (B1T Rolle T)
++DESCRIPTION:Person: Kramers N.\; Dienstkürzel: B1F\; Dienst: Tour B1 - Fahrer - 06:00-18:00\; Quelle: 2612 V3.pdf\; Planversion: 3\; Besatzungsmitglieder: Pendl F. (B1B Rolle B)\, Poosch T. (B1T Rolle T)
 
 GEÄNDERT: kramers-n-20261228@kalender-automation.local
 --- alt
@@ -180,8 +224,8 @@ GEÄNDERT: kramers-n-20261228@kalender-automation.local
  DTSTART;TZID=Europe/Vienna:20261228T073000
  DTEND;TZID=Europe/Vienna:20261228T173000
  SUMMARY:T6F - Tour T6 - Fahrer - 07:30-17:30
--DESCRIPTION:Person: Kramers N.\; Dienstkürzel: T6F\; Dienst: Tour T6 - Fahrer - 07:30-17:30\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: Depauly M. (T6T Rolle T)
-+DESCRIPTION:Person: Kramers N.\; Dienstkürzel: T6F\; Dienst: Tour T6 - Fahrer - 07:30-17:30\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Depauly M. (T6T Rolle T)
+-DESCRIPTION:Person: Kramers N.\; Dienstkürzel: T6F\; Dienst: Tour T6 - Fahrer - 07:30-17:30\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Depauly M. (T6T Rolle T)
++DESCRIPTION:Person: Kramers N.\; Dienstkürzel: T6F\; Dienst: Tour T6 - Fahrer - 07:30-17:30\; Quelle: 2612 V3.pdf\; Planversion: 3\; Besatzungsmitglieder: Depauly M. (T6T Rolle T)
 
 GEÄNDERT: kramers-n-20261229@kalender-automation.local
 --- alt
@@ -190,8 +234,8 @@ GEÄNDERT: kramers-n-20261229@kalender-automation.local
  DTSTART;TZID=Europe/Vienna:20261229T063000
  DTEND;TZID=Europe/Vienna:20261229T183000
  SUMMARY:B2F - Tour B2 - Fahrer - 06:30-18:30
--DESCRIPTION:Person: Kramers N.\; Dienstkürzel: B2F\; Dienst: Tour B2 - Fahrer - 06:30-18:30\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: Irnleitner R. (B2T Rolle T)\, Kroißl M. (B2B Rolle B)
-+DESCRIPTION:Person: Kramers N.\; Dienstkürzel: B2F\; Dienst: Tour B2 - Fahrer - 06:30-18:30\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Irnleitner R. (B2T Rolle T)\, Kroißl M. (B2B Rolle B)
+-DESCRIPTION:Person: Kramers N.\; Dienstkürzel: B2F\; Dienst: Tour B2 - Fahrer - 06:30-18:30\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Irnleitner R. (B2T Rolle T)\, Kroißl M. (B2B Rolle B)
++DESCRIPTION:Person: Kramers N.\; Dienstkürzel: B2F\; Dienst: Tour B2 - Fahrer - 06:30-18:30\; Quelle: 2612 V3.pdf\; Planversion: 3\; Besatzungsmitglieder: Irnleitner R. (B2T Rolle T)\, Kroißl M. (B2B Rolle B)
 
 GEÄNDERT: kramers-n-20261230@kalender-automation.local
 --- alt
@@ -200,8 +244,8 @@ GEÄNDERT: kramers-n-20261230@kalender-automation.local
  DTSTART;TZID=Europe/Vienna:20261230T073000
  DTEND;TZID=Europe/Vienna:20261230T173000
  SUMMARY:T6F - Tour T6 - Fahrer - 07:30-17:30
--DESCRIPTION:Person: Kramers N.\; Dienstkürzel: T6F\; Dienst: Tour T6 - Fahrer - 07:30-17:30\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: Stary R. (T6T Rolle T)
-+DESCRIPTION:Person: Kramers N.\; Dienstkürzel: T6F\; Dienst: Tour T6 - Fahrer - 07:30-17:30\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Schönbauer V. (T6T Rolle T)
+-DESCRIPTION:Person: Kramers N.\; Dienstkürzel: T6F\; Dienst: Tour T6 - Fahrer - 07:30-17:30\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Schönbauer V. (T6T Rolle T)
++DESCRIPTION:Person: Kramers N.\; Dienstkürzel: T6F\; Dienst: Tour T6 - Fahrer - 07:30-17:30\; Quelle: 2612 V3.pdf\; Planversion: 3\; Besatzungsmitglieder: Schönbauer V. (T6T Rolle T)
 
 GEÄNDERT: kramers-n-20261231@kalender-automation.local
 --- alt
@@ -210,5 +254,5 @@ GEÄNDERT: kramers-n-20261231@kalender-automation.local
  DTSTART;VALUE=DATE:20261231
  DTEND;VALUE=DATE:20270101
  SUMMARY:X - Wunschfrei
--DESCRIPTION:Person: Kramers N.\; Dienstkürzel: X\; Dienst: Wunschfrei\; Quelle: 2612 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: keine weiteren erkannt\; Dauer: 8 Stunden\; Beginn laut Plan unbekannt
-+DESCRIPTION:Person: Kramers N.\; Dienstkürzel: X\; Dienst: Wunschfrei\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: keine weiteren erkannt\; Dauer: 8 Stunden\; Beginn laut Plan unbekannt
+-DESCRIPTION:Person: Kramers N.\; Dienstkürzel: X\; Dienst: Wunschfrei\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: keine weiteren erkannt\; Dauer: 8 Stunden\; Beginn laut Plan unbekannt
++DESCRIPTION:Person: Kramers N.\; Dienstkürzel: X\; Dienst: Wunschfrei\; Quelle: 2612 V3.pdf\; Planversion: 3\; Besatzungsmitglieder: keine weiteren erkannt\; Dauer: 8 Stunden\; Beginn laut Plan unbekannt

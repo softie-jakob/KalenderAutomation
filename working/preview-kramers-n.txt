@@ -1,7 +1,7 @@
 Person: Kramers N.
 Quelle: Mehrere Dienstpläne
-Plan: 020RKT, Version: 2
-Zeitraum: 01.10.2026–31.12.2026
+Plan: 020RKT, Version: 1
+Zeitraum: 01.10.2026–31.01.2027
 
 Termine:
 02.10.2026  12B  08:00–19:30  Tour 12 - BF - 08:00-19:30
@@ -65,8 +65,37 @@ Termine:
 29.12.2026  B2F  06:30–18:30  Tour B2 - Fahrer - 06:30-18:30
 30.12.2026  T6F  07:30–17:30  Tour T6 - Fahrer - 07:30-17:30
 31.12.2026  X    ganztägig; Beginn unbekannt  Wunschfrei
+02.01.2027  03F  ganztägig; Beginn unbekannt  Unbekanntes Dienstkürzel
+04.01.2027  X    ganztägig; Beginn unbekannt  Wunschfrei
+05.01.2027  X    ganztägig; Beginn unbekannt  Wunschfrei
+07.01.2027  03F  ganztägig; Beginn unbekannt  Unbekanntes Dienstkürzel
+08.01.2027  03F  ganztägig; Beginn unbekannt  Unbekanntes Dienstkürzel
+09.01.2027  03F  ganztägig; Beginn unbekannt  Unbekanntes Dienstkürzel
+11.01.2027  T5F  07:30–17:30  Tour T5 - Fahrer - 07:30-17:30
+12.01.2027  01F  ganztägig; Beginn unbekannt  Unbekanntes Dienstkürzel
+13.01.2027  B3F  08:00–19:30  Tour B3 - Fahrer - 08:00-19:30
+14.01.2027  B2F  06:30–18:30  Tour B2 - Fahrer - 06:30-18:30
+16.01.2027  03F  ganztägig; Beginn unbekannt  Unbekanntes Dienstkürzel
+18.01.2027  FD   07:00–18:00  Fahrdienstreserve
+20.01.2027  13F  08:00–19:30  Tour 13 - Fahrer - 08:00-19:30
+21.01.2027  T6F  07:30–17:30  Tour T6 - Fahrer - 07:30-17:30
+22.01.2027  T6F  07:30–17:30  Tour T6 - Fahrer - 07:30-17:30
+23.01.2027  01F  ganztägig; Beginn unbekannt  Unbekanntes Dienstkürzel
+25.01.2027  FD   07:00–18:00  Fahrdienstreserve
+26.01.2027  T4F  07:00–17:30  Tour T4 - Fahrer - 07:00-17:30
+27.01.2027  17F  07:00–19:00  Tour 17 - Fahrer - 07:00-19:00
+28.01.2027  X    ganztägig; Beginn unbekannt  Wunschfrei
+29.01.2027  U    ganztägig; Beginn unbekannt  Urlaub
+30.01.2027  U    ganztägig; Beginn unbekannt  Urlaub
 
 Warnungen:
 - 2026-10-10: Kürzel '03B' fehlt in der Legende.
 - 2026-12-18: Kürzel '03F' fehlt in der Legende.
 - 2026-12-21: Kürzel '03F' fehlt in der Legende.
+- 2027-01-02: Kürzel '03F' fehlt in der Legende.
+- 2027-01-07: Kürzel '03F' fehlt in der Legende.
+- 2027-01-08: Kürzel '03F' fehlt in der Legende.
+- 2027-01-09: Kürzel '03F' fehlt in der Legende.
+- 2027-01-12: Kürzel '01F' fehlt in der Legende.
+- 2027-01-16: Kürzel '03F' fehlt in der Legende.
+- 2027-01-23: Kürzel '01F' fehlt in der Legende.

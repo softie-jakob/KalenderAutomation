@@ -1,7 +1,7 @@
 Person: Wieder D.
 Quelle: Mehrere Dienstpläne
-Plan: 020RKT, Version: 2
-Zeitraum: 01.10.2026–31.12.2026
+Plan: 020RKT, Version: 1
+Zeitraum: 01.10.2026–31.01.2027
 
 Termine:
 01.10.2026  05B  ganztägig; Beginn unbekannt  Unbekanntes Dienstkürzel
@@ -47,9 +47,9 @@ Termine:
 05.12.2026  U    ganztägig; Beginn unbekannt  Urlaub
 06.12.2026  U    ganztägig; Beginn unbekannt  Urlaub
 07.12.2026  20T  07:00–19:00  Tour 20 - T - 07:00-19:00
-09.12.2026  FD   07:00–18:00  Fahrdienstreserve
+09.12.2026  05B  ganztägig; Beginn unbekannt  Unbekanntes Dienstkürzel
 11.12.2026  20T  07:00–19:00  Tour 20 - T - 07:00-19:00
-14.12.2026  FD   07:00–18:00  Fahrdienstreserve
+14.12.2026  R3B  07:30–19:30  RTW 3 - BF - 7:30-19:30
 15.12.2026  17T  07:00–19:30  Tour 17 - TF - 07:00-19:30
 16.12.2026  20T  07:00–19:00  Tour 20 - T - 07:00-19:00
 18.12.2026  R4B  07:30–19:30  RTW 4 - BF - 7:30-19:30
@@ -59,8 +59,25 @@ Termine:
 23.12.2026  11T  08:00–19:30  Tour 11 - TF - 08:00-19:30
 29.12.2026  20T  07:00–19:00  Tour 20 - T - 07:00-19:00
 30.12.2026  20T  07:00–19:00  Tour 20 - T - 07:00-19:00
+02.01.2027  FD   07:00–18:00  Fahrdienstreserve
+04.01.2027  SAT  06:45–19:00  Tour SK 2- TF - 06:45-19:00
+05.01.2027  17T  07:00–19:30  Tour 17 - TF - 07:00-19:30
+11.01.2027  18T  07:30–19:00  Tour 18 - T - 07:30-19:00
+12.01.2027  16T  08:00–19:30  Tour 16 - TF - 08:00-19:30
+13.01.2027  T7T  07:30–18:00  Tour T7 - TF - 07:30-18:00
+15.01.2027  R4B  07:30–19:30  RTW 4 - BF - 7:30-19:30
+16.01.2027  FD   07:00–18:00  Fahrdienstreserve
+18.01.2027  FD   07:00–18:00  Fahrdienstreserve
+19.01.2027  19T  07:00–19:00  Tour 19 - T - 07:00-19:00
+21.01.2027  FD   07:00–18:00  Fahrdienstreserve
+22.01.2027  18T  07:30–19:00  Tour 18 - T - 07:30-19:00
+23.01.2027  FD   07:00–18:00  Fahrdienstreserve
+25.01.2027  FD   07:00–18:00  Fahrdienstreserve
+26.01.2027  12B  08:00–19:30  Tour 12 - BF - 08:00-19:30
+27.01.2027  11T  08:00–19:30  Tour 11 - TF - 08:00-19:30
 
 Warnungen:
 - 2026-10-01: Kürzel '05B' fehlt in der Legende.
 - 2026-10-24: Kürzel '03B' fehlt in der Legende.
 - 2026-11-05: Kürzel '02T' fehlt in der Legende.
+- 2026-12-09: Kürzel '05B' fehlt in der Legende.
