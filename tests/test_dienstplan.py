@@ -220,6 +220,27 @@ R12B   Tour R12 - BF - 06:30-18:00
 
         self.assertEqual(plan.shifts[0].definition.code, "R12B")
 
+    def test_pdf_row_keeps_first_multiletter_shift_code_after_person_name(self) -> None:
+        from pathlib import Path
+        import tempfile
+
+        text = """Dienstplan: 020RKT Von: 01.01.2027 Bis: 03.01.2027 Version: 01
+01 02 03
+Gruber J. XR
+07B
+.
+100:00
+06B   Tour 6 - BF - 06:00-18:00   07B   Tour 7 - BF - 06:30-18:00
+XR   Wunschfrei
+"""
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "plan.txt"
+            path.write_text(text, encoding="utf-8")
+            plan = parse_plan(path)
+
+        self.assertEqual(plan.shifts[0].day, date(2027, 1, 1))
+        self.assertEqual(plan.shifts[0].definition.code, "XR")
+
     def test_process_saves_extracted_text_and_ics(self) -> None:
         from pathlib import Path
         import tempfile

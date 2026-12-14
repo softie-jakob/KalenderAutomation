@@ -206,7 +206,7 @@ def _tour_and_role(code: str) -> Optional[tuple[str, str]]:
 def _pdf_row_values(text: str, person: str, expected_days: int) -> Optional[list[str]]:
     lines = text.splitlines()
     person_marker = re.escape(person.rstrip("."))
-    suffix_pattern = re.compile(rf"^{person_marker}\.\s+[A-Za-z]+$")
+    suffix_pattern = re.compile(rf"^{person_marker}\.\s+[A-Za-z]$")
     try:
         start = next(
             index for index, line in enumerate(lines)

@@ -1,46 +1,46 @@
-Neue Termine: 0
+Neue Termine: 21
 Geänderte Termine: 0
-Entfernte Termine: 21
+Entfernte Termine: 0
 Unveränderte Termine: 60
 
-ENTFERNT: gruber-j-20270101@kalender-automation.local
+NEU: gruber-j-20270101@kalender-automation.local
 
-ENTFERNT: gruber-j-20270102@kalender-automation.local
+NEU: gruber-j-20270102@kalender-automation.local
 
-ENTFERNT: gruber-j-20270104@kalender-automation.local
+NEU: gruber-j-20270104@kalender-automation.local
 
-ENTFERNT: gruber-j-20270105@kalender-automation.local
+NEU: gruber-j-20270105@kalender-automation.local
 
-ENTFERNT: gruber-j-20270107@kalender-automation.local
+NEU: gruber-j-20270107@kalender-automation.local
 
-ENTFERNT: gruber-j-20270108@kalender-automation.local
+NEU: gruber-j-20270108@kalender-automation.local
 
-ENTFERNT: gruber-j-20270109@kalender-automation.local
+NEU: gruber-j-20270109@kalender-automation.local
 
-ENTFERNT: gruber-j-20270111@kalender-automation.local
+NEU: gruber-j-20270111@kalender-automation.local
 
-ENTFERNT: gruber-j-20270112@kalender-automation.local
+NEU: gruber-j-20270112@kalender-automation.local
 
-ENTFERNT: gruber-j-20270113@kalender-automation.local
+NEU: gruber-j-20270113@kalender-automation.local
 
-ENTFERNT: gruber-j-20270114@kalender-automation.local
+NEU: gruber-j-20270114@kalender-automation.local
 
-ENTFERNT: gruber-j-20270115@kalender-automation.local
+NEU: gruber-j-20270115@kalender-automation.local
 
-ENTFERNT: gruber-j-20270116@kalender-automation.local
+NEU: gruber-j-20270116@kalender-automation.local
 
-ENTFERNT: gruber-j-20270118@kalender-automation.local
+NEU: gruber-j-20270118@kalender-automation.local
 
-ENTFERNT: gruber-j-20270120@kalender-automation.local
+NEU: gruber-j-20270120@kalender-automation.local
 
-ENTFERNT: gruber-j-20270121@kalender-automation.local
+NEU: gruber-j-20270121@kalender-automation.local
 
-ENTFERNT: gruber-j-20270122@kalender-automation.local
+NEU: gruber-j-20270122@kalender-automation.local
 
-ENTFERNT: gruber-j-20270125@kalender-automation.local
+NEU: gruber-j-20270125@kalender-automation.local
 
-ENTFERNT: gruber-j-20270126@kalender-automation.local
+NEU: gruber-j-20270126@kalender-automation.local
 
-ENTFERNT: gruber-j-20270127@kalender-automation.local
+NEU: gruber-j-20270127@kalender-automation.local
 
-ENTFERNT: gruber-j-20270128@kalender-automation.local
+NEU: gruber-j-20270128@kalender-automation.local
