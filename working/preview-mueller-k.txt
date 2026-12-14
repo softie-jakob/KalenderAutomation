@@ -1,0 +1,45 @@
+Person: Müller K.
+Quelle: Mehrere Dienstpläne
+Plan: 020RKT, Version: 1
+Zeitraum: 01.12.2026–31.01.2027
+
+Termine:
+01.12.2026  T1T  06:30–17:30  Tour T1 - TF - 06:30-17:30
+03.12.2026  T6T  07:30–17:30  Tour T6 - TF - 07:30-17:30
+07.12.2026  T2T  06:30–17:30  Tour T2 - TF - 06:30-17:30
+09.12.2026  T6T  07:30–17:30  Tour T6 - TF - 07:30-17:30
+10.12.2026  T2T  06:30–17:30  Tour T2 - TF - 06:30-17:30
+11.12.2026  R4B  07:30–19:30  RTW 4 - BF - 7:30-19:30
+14.12.2026  H1B  06:00–18:00  Dst Hof Beifahrer 2
+16.12.2026  T4T  07:00–17:30  Tour T4 - TF - 07:00-17:30
+17.12.2026  T1T  06:30–17:30  Tour T1 - TF - 06:30-17:30
+18.12.2026  07B  06:30–18:00  Tour 7 - BF - 06:30-18:00
+19.12.2026  02B  06:00–17:00  Tour 2 - BF - 06:00-17:00
+21.12.2026  01B  ganztägig; Beginn unbekannt  Unbekanntes Dienstkürzel
+22.12.2026  SAB  06:45–19:00  Tour SK 2 - BF - 06:45-19:00
+23.12.2026  16B  08:00–19:30  Tour 16 - BF - 08:00-19:30
+24.12.2026  B1T  06:00–18:00  Tour B1 - TF - 06:00-18:00
+30.12.2026  07B  06:30–18:00  Tour 7 - BF - 06:30-18:00
+31.12.2026  16B  08:00–19:30  Tour 16 - BF - 08:00-19:30
+02.01.2027  R3B  07:30–19:30  RTW 3 - BF - 7:30-19:30
+04.01.2027  R2B  06:00–18:00  RTW 2 - BF - 6:00-18:00
+05.01.2027  A    ganztägig; Beginn unbekannt  LSt Ausbildung 8h
+07.01.2027  A    ganztägig; Beginn unbekannt  LSt Ausbildung 8h
+08.01.2027  T3T  06:30–17:30  Tour T3 - TF - 06:30-17:30
+11.01.2027  T1T  06:30–17:30  Tour T1 - TF - 06:30-17:30
+12.01.2027  07B  06:30–18:00  Tour 7 - BF - 06:30-18:00
+13.01.2027  06B  06:00–18:00  Tour 6 - BF - 06:00-18:00
+15.01.2027  01B  ganztägig; Beginn unbekannt  Unbekanntes Dienstkürzel
+18.01.2027  B1B  06:00–18:00  Tour B1 - BF - 06:00-18:00
+19.01.2027  T7T  07:30–18:00  Tour T7 - TF - 07:30-18:00
+20.01.2027  12B  08:00–19:30  Tour 12 - BF - 08:00-19:30
+21.01.2027  FD   07:00–18:00  Fahrdienstreserve
+22.01.2027  T4T  07:00–17:30  Tour T4 - TF - 07:00-17:30
+25.01.2027  B1T  06:00–18:00  Tour B1 - TF - 06:00-18:00
+26.01.2027  07B  06:30–18:00  Tour 7 - BF - 06:30-18:00
+28.01.2027  07B  06:30–18:00  Tour 7 - BF - 06:30-18:00
+30.01.2027  B2T  06:30–18:30  Tour B2 - TF - 06:30-18:30
+
+Warnungen:
+- 2026-12-21: Kürzel '01B' fehlt in der Legende.
+- 2027-01-15: Kürzel '01B' fehlt in der Legende.

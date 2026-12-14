@@ -195,28 +195,34 @@ def _row_values(line: str, expected_days: int) -> Optional[tuple[str, list[str]]
 
 
 def _tour_and_role(code: str) -> Optional[tuple[str, str]]:
-    if len(code) != 3 or not all(character.isalnum() for character in code):
+    if len(code) < 3 or not all(character.isalnum() for character in code):
         return None
-    role = code[2].upper()
+    role = code[-1].upper()
     if role not in {"B", "F", "T"}:
         return None
-    return code[:2].upper(), role
+    return code[:-1].upper(), role
 
 
 def _pdf_row_values(text: str, person: str, expected_days: int) -> Optional[list[str]]:
     lines = text.splitlines()
+    person_marker = re.escape(person.rstrip("."))
+    suffix_pattern = re.compile(rf"^{person_marker}\.\s+[A-Za-z]+$")
     try:
         start = next(
             index for index, line in enumerate(lines)
             if line.strip() == person or line.strip().startswith(f"{person} ")
+            or suffix_pattern.fullmatch(line.strip())
         )
     except StopIteration:
         return None
     codes: list[str] = []
+    category_suffix = bool(suffix_pattern.fullmatch(lines[start].strip()))
     for index, line in enumerate(lines[start:], start):
         tokens = line.split()
         if index == start:
             tokens = tokens[len(person.split()):]
+            if category_suffix and tokens:
+                tokens = tokens[1:]
         for token in tokens:
             if re.fullmatch(r"\d+:\d+", token):
                 return codes[:expected_days] if len(codes) >= expected_days else None
@@ -310,7 +316,7 @@ def parse_plan(
         elif code not in SPECIAL_ALL_DAY_CODES and not definition.is_timed:
             warnings.append(f"{day.isoformat()}: {code} hat keine auswertbare Uhrzeit.")
         crew_members: list[str] = []
-        tour_and_role = _tour_and_role(code)
+        tour_and_role = None if code in SPECIAL_ALL_DAY_CODES else _tour_and_role(code)
         if tour_and_role is not None:
             tour, _ = tour_and_role
             for name, person_codes in rows.items():
@@ -426,11 +432,18 @@ def select_latest_plan(
     parsed: list[tuple[Path, Plan, str, tuple[int, int, int]]] = []
     for path in candidates:
         text = _read_source_text(path)
-        plan = parse_plan(path, target_person=target_person, text=text)
+        try:
+            plan = parse_plan(path, target_person=target_person, text=text)
+        except ValueError as error:
+            if f"Person {target_person!r} wurde nicht gefunden." in str(error):
+                continue
+            raise
         filename_key = _filename_plan_key(path)
         if filename_key is None:
             filename_key = (plan.start.year, plan.start.month, plan.version)
         parsed.append((path, plan, text, filename_key))
+    if not parsed:
+        raise ValueError(f"Person {target_person!r} wurde nicht gefunden.")
 
     latest_by_month: dict[tuple[int, int], tuple[Path, Plan, str, tuple[int, int, int]]] = {}
     for item in parsed:

@@ -152,6 +152,29 @@ class DienstplanTests(unittest.TestCase):
 
         self.assertIn("Kollege T. (B1T Rolle T)", ics.replace("\r\n ", ""))
 
+    def test_crew_matching_supports_long_tour_codes_and_ignores_special_codes(self) -> None:
+        from pathlib import Path
+        import tempfile
+
+        text = TEXT.replace("07B SEF", "R12B SEF").replace("07T .", "R12T .")
+        text = text.replace("07B   Tour 7", "R12B   Tour R12").replace(
+            "SEF   SEF", "R12T   Tour R12 - TF - 06:30-18:00   SEF   SEF"
+        )
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "plan.txt"
+            path.write_text(text, encoding="utf-8")
+            plan = parse_plan(path)
+
+        self.assertEqual(
+            plan.shifts[0].crew_members,
+            ("Kollege T. (R12T Rolle T)",),
+        )
+
+        self.assertNotIn(
+            "SEF Rolle",
+            build_ics(plan).replace("\r\n ", ""),
+        )
+
     def test_pdf_rows_keep_first_code_after_name_marker(self) -> None:
         from pathlib import Path
         import tempfile
@@ -176,6 +199,26 @@ Kollege T. 100:00
             plan = parse_plan(path)
 
         self.assertEqual(plan.shifts[0].crew_members, ("Kollege T. (07T Rolle T)",))
+
+    def test_pdf_row_accepts_category_suffix_after_person_name(self) -> None:
+        from pathlib import Path
+        import tempfile
+
+        text = """Dienstplan: 020RKT Von: 01.11.2026 Bis: 03.11.2026 Version: 03
+01 02 03
+Müller K. E
+R12B
+.
+.
+Müller K. 100:00
+R12B   Tour R12 - BF - 06:30-18:00
+"""
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "plan.txt"
+            path.write_text(text, encoding="utf-8")
+            plan = parse_plan(path, target_person="Müller K.")
+
+        self.assertEqual(plan.shifts[0].definition.code, "R12B")
 
     def test_process_saves_extracted_text_and_ics(self) -> None:
         from pathlib import Path
