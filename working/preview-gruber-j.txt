@@ -71,7 +71,7 @@ Termine:
 07.01.2027  Ü2F  07:00–19:00  Tour Ü2 - Fahrer - 07:00-19:00
 08.01.2027  18F  07:30–19:00  Tour 18 - Fahrer - 07:30-19:00
 09.01.2027  FD   07:00–18:00  Fahrdienstreserve
-11.01.2027  01F  ganztägig; Beginn unbekannt  Unbekanntes Dienstkürzel
+11.01.2027  01F  06:00–17:00  Tour 1 - Fahrer - 06:00-17:00
 12.01.2027  X    ganztägig; Beginn unbekannt  Wunschfrei
 13.01.2027  T3F  06:30–17:30  Tour T3 - Fahrer - 06:30-17:30
 14.01.2027  T2F  06:30–17:30  Tour T2 - Fahrer - 06:30-17:30
@@ -79,7 +79,7 @@ Termine:
 16.01.2027  XR   ganztägig; Beginn unbekannt  Wunschfrei
 18.01.2027  T3F  06:30–17:30  Tour T3 - Fahrer - 06:30-17:30
 20.01.2027  SAF  06:45–19:00  Tour SK 2 - F - 06:45-19:00
-21.01.2027  01F  ganztägig; Beginn unbekannt  Unbekanntes Dienstkürzel
+21.01.2027  01F  06:00–17:00  Tour 1 - Fahrer - 06:00-17:00
 22.01.2027  H1F  ganztägig; Beginn unbekannt  Unbekanntes Dienstkürzel
 25.01.2027  T7F  07:30–18:00  Tour T7 - Fahrer - 07:30-18:00
 26.01.2027  B3F  08:00–19:30  Tour B3 - Fahrer - 08:00-19:30
@@ -87,6 +87,4 @@ Termine:
 28.01.2027  Ü2F  07:00–19:00  Tour Ü2 - Fahrer - 07:00-19:00
 
 Warnungen:
-- 2027-01-11: Kürzel '01F' fehlt in der Legende.
-- 2027-01-21: Kürzel '01F' fehlt in der Legende.
 - 2027-01-22: Kürzel 'H1F' fehlt in der Legende.

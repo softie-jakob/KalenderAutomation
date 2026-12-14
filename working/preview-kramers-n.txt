@@ -9,7 +9,7 @@ Termine:
 05.10.2026  T3T  06:30–17:30  Tour T3 - TF - 06:30-17:30
 06.10.2026  SEF  ganztägig; Beginn unbekannt  SEF Ausbildung - 8h
 09.10.2026  B2B  06:30–18:30  Tour B2 - BF - 06:30-18:30
-10.10.2026  03B  ganztägig; Beginn unbekannt  Unbekanntes Dienstkürzel
+10.10.2026  03B  06:00–18:00  Tour 3 - BF - 06:00-18:00
 12.10.2026  T1F  06:30–17:30  Tour T1 - Fahrer - 06:30-17:30
 14.10.2026  R2B  06:00–18:00  RTW 2 - BF - 6:00-18:00
 15.10.2026  B1F  06:00–18:00  Tour B1 - Fahrer - 06:00-18:00
@@ -55,8 +55,8 @@ Termine:
 15.12.2026  T2F  06:30–17:30  Tour T2 - Fahrer - 06:30-17:30
 16.12.2026  17F  07:00–19:00  Tour 17 - Fahrer - 07:00-19:00
 17.12.2026  T1F  06:30–17:30  Tour T1 - Fahrer - 06:30-17:30
-18.12.2026  03F  ganztägig; Beginn unbekannt  Unbekanntes Dienstkürzel
-21.12.2026  03F  ganztägig; Beginn unbekannt  Unbekanntes Dienstkürzel
+18.12.2026  03F  06:00–18:00  Tour 3 - Fahrer - 06:00-18:00
+21.12.2026  03F  06:00–18:00  Tour 3 - Fahrer - 06:00-18:00
 22.12.2026  T3F  06:30–17:30  Tour T3 - Fahrer - 06:30-17:30
 23.12.2026  X    ganztägig; Beginn unbekannt  Wunschfrei
 24.12.2026  X    ganztägig; Beginn unbekannt  Wunschfrei
@@ -65,22 +65,22 @@ Termine:
 29.12.2026  B2F  06:30–18:30  Tour B2 - Fahrer - 06:30-18:30
 30.12.2026  T6F  07:30–17:30  Tour T6 - Fahrer - 07:30-17:30
 31.12.2026  X    ganztägig; Beginn unbekannt  Wunschfrei
-02.01.2027  03F  ganztägig; Beginn unbekannt  Unbekanntes Dienstkürzel
+02.01.2027  03F  06:00–18:00  Tour 3 - Fahrer - 06:00-18:00
 04.01.2027  X    ganztägig; Beginn unbekannt  Wunschfrei
 05.01.2027  X    ganztägig; Beginn unbekannt  Wunschfrei
-07.01.2027  03F  ganztägig; Beginn unbekannt  Unbekanntes Dienstkürzel
-08.01.2027  03F  ganztägig; Beginn unbekannt  Unbekanntes Dienstkürzel
-09.01.2027  03F  ganztägig; Beginn unbekannt  Unbekanntes Dienstkürzel
+07.01.2027  03F  06:00–18:00  Tour 3 - Fahrer - 06:00-18:00
+08.01.2027  03F  06:00–18:00  Tour 3 - Fahrer - 06:00-18:00
+09.01.2027  03F  06:00–18:00  Tour 3 - Fahrer - 06:00-18:00
 11.01.2027  T5F  07:30–17:30  Tour T5 - Fahrer - 07:30-17:30
-12.01.2027  01F  ganztägig; Beginn unbekannt  Unbekanntes Dienstkürzel
+12.01.2027  01F  06:00–17:00  Tour 1 - Fahrer - 06:00-17:00
 13.01.2027  B3F  08:00–19:30  Tour B3 - Fahrer - 08:00-19:30
 14.01.2027  B2F  06:30–18:30  Tour B2 - Fahrer - 06:30-18:30
-16.01.2027  03F  ganztägig; Beginn unbekannt  Unbekanntes Dienstkürzel
+16.01.2027  03F  06:00–18:00  Tour 3 - Fahrer - 06:00-18:00
 18.01.2027  FD   07:00–18:00  Fahrdienstreserve
 20.01.2027  13F  08:00–19:30  Tour 13 - Fahrer - 08:00-19:30
 21.01.2027  T6F  07:30–17:30  Tour T6 - Fahrer - 07:30-17:30
 22.01.2027  T6F  07:30–17:30  Tour T6 - Fahrer - 07:30-17:30
-23.01.2027  01F  ganztägig; Beginn unbekannt  Unbekanntes Dienstkürzel
+23.01.2027  01F  06:00–17:00  Tour 1 - Fahrer - 06:00-17:00
 25.01.2027  FD   07:00–18:00  Fahrdienstreserve
 26.01.2027  T4F  07:00–17:30  Tour T4 - Fahrer - 07:00-17:30
 27.01.2027  17F  07:00–19:00  Tour 17 - Fahrer - 07:00-19:00
@@ -89,13 +89,4 @@ Termine:
 30.01.2027  U    ganztägig; Beginn unbekannt  Urlaub
 
 Warnungen:
-- 2026-10-10: Kürzel '03B' fehlt in der Legende.
-- 2026-12-18: Kürzel '03F' fehlt in der Legende.
-- 2026-12-21: Kürzel '03F' fehlt in der Legende.
-- 2027-01-02: Kürzel '03F' fehlt in der Legende.
-- 2027-01-07: Kürzel '03F' fehlt in der Legende.
-- 2027-01-08: Kürzel '03F' fehlt in der Legende.
-- 2027-01-09: Kürzel '03F' fehlt in der Legende.
-- 2027-01-12: Kürzel '01F' fehlt in der Legende.
-- 2027-01-16: Kürzel '03F' fehlt in der Legende.
-- 2027-01-23: Kürzel '01F' fehlt in der Legende.
+- keine

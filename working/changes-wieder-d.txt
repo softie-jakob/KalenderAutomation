@@ -1,234 +1,60 @@
-Neue Termine: 16
-Geänderte Termine: 19
+Neue Termine: 0
+Geänderte Termine: 4
 Entfernte Termine: 0
-Unveränderte Termine: 36
+Unveränderte Termine: 67
 
-NEU: wieder-d-20270102@kalender-automation.local
-
-NEU: wieder-d-20270104@kalender-automation.local
-
-NEU: wieder-d-20270105@kalender-automation.local
-
-NEU: wieder-d-20270111@kalender-automation.local
-
-NEU: wieder-d-20270112@kalender-automation.local
-
-NEU: wieder-d-20270113@kalender-automation.local
-
-NEU: wieder-d-20270115@kalender-automation.local
-
-NEU: wieder-d-20270116@kalender-automation.local
-
-NEU: wieder-d-20270118@kalender-automation.local
-
-NEU: wieder-d-20270119@kalender-automation.local
-
-NEU: wieder-d-20270121@kalender-automation.local
-
-NEU: wieder-d-20270122@kalender-automation.local
-
-NEU: wieder-d-20270123@kalender-automation.local
-
-NEU: wieder-d-20270125@kalender-automation.local
-
-NEU: wieder-d-20270126@kalender-automation.local
-
-NEU: wieder-d-20270127@kalender-automation.local
-
-GEÄNDERT: wieder-d-20261201@kalender-automation.local
+GEÄNDERT: wieder-d-20261001@kalender-automation.local
 --- alt
 +++ neu
-@@ -2,4 +2,4 @@
- DTSTART;VALUE=DATE:20261201
- DTEND;VALUE=DATE:20261202
- SUMMARY:U - Urlaub
--DESCRIPTION:Person: Wieder D.\; Dienstkürzel: U\; Dienst: Urlaub\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: keine weiteren erkannt\; Dauer: 8 Stunden\; Beginn laut Plan unbekannt
-+DESCRIPTION:Person: Wieder D.\; Dienstkürzel: U\; Dienst: Urlaub\; Quelle: 2612 V3.pdf\; Planversion: 3\; Besatzungsmitglieder: keine weiteren erkannt\; Dauer: 8 Stunden\; Beginn laut Plan unbekannt
+@@ -1,5 +1,5 @@
+ UID:wieder-d-20261001@kalender-automation.local
+-DTSTART;VALUE=DATE:20261001
+-DTEND;VALUE=DATE:20261002
+-SUMMARY:05B - Unbekanntes Dienstkürzel
+-DESCRIPTION:Person: Wieder D.\; Dienstkürzel: 05B\; Dienst: Unbekanntes Dienstkürzel\; Quelle: 2610 V3.pdf\; Planversion: 3\; Besatzungsmitglieder: Boldisz M. (05F Rolle F)\, Müller L. (05T Rolle T)\; Dauer: 8 Stunden\; Beginn laut Plan unbekannt
++DTSTART;TZID=Europe/Vienna:20261001T060000
++DTEND;TZID=Europe/Vienna:20261001T180000
++SUMMARY:05B - Tour 5 - BF - 06:00-18:00
++DESCRIPTION:Person: Wieder D.\; Dienstkürzel: 05B\; Dienst: Tour 5 - BF - 06:00-18:00\; Quelle: 2610 V3.pdf\; Planversion: 3\; Besatzungsmitglieder: Boldisz M. (05F Rolle F)\, Müller L. (05T Rolle T)
 
-GEÄNDERT: wieder-d-20261202@kalender-automation.local
+GEÄNDERT: wieder-d-20261024@kalender-automation.local
 --- alt
 +++ neu
-@@ -2,4 +2,4 @@
- DTSTART;VALUE=DATE:20261202
- DTEND;VALUE=DATE:20261203
- SUMMARY:U - Urlaub
--DESCRIPTION:Person: Wieder D.\; Dienstkürzel: U\; Dienst: Urlaub\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: keine weiteren erkannt\; Dauer: 8 Stunden\; Beginn laut Plan unbekannt
-+DESCRIPTION:Person: Wieder D.\; Dienstkürzel: U\; Dienst: Urlaub\; Quelle: 2612 V3.pdf\; Planversion: 3\; Besatzungsmitglieder: keine weiteren erkannt\; Dauer: 8 Stunden\; Beginn laut Plan unbekannt
+@@ -1,5 +1,5 @@
+ UID:wieder-d-20261024@kalender-automation.local
+-DTSTART;VALUE=DATE:20261024
+-DTEND;VALUE=DATE:20261025
+-SUMMARY:03B - Unbekanntes Dienstkürzel
+-DESCRIPTION:Person: Wieder D.\; Dienstkürzel: 03B\; Dienst: Unbekanntes Dienstkürzel\; Quelle: 2610 V3.pdf\; Planversion: 3\; Besatzungsmitglieder: Huber P. (03T Rolle T)\, Schober D. (03F Rolle F)\; Dauer: 8 Stunden\; Beginn laut Plan unbekannt
++DTSTART;TZID=Europe/Vienna:20261024T060000
++DTEND;TZID=Europe/Vienna:20261024T180000
++SUMMARY:03B - Tour 3 - BF - 06:00-18:00
++DESCRIPTION:Person: Wieder D.\; Dienstkürzel: 03B\; Dienst: Tour 3 - BF - 06:00-18:00\; Quelle: 2610 V3.pdf\; Planversion: 3\; Besatzungsmitglieder: Huber P. (03T Rolle T)\, Schober D. (03F Rolle F)
 
-GEÄNDERT: wieder-d-20261203@kalender-automation.local
+GEÄNDERT: wieder-d-20261105@kalender-automation.local
 --- alt
 +++ neu
-@@ -2,4 +2,4 @@
- DTSTART;VALUE=DATE:20261203
- DTEND;VALUE=DATE:20261204
- SUMMARY:U - Urlaub
--DESCRIPTION:Person: Wieder D.\; Dienstkürzel: U\; Dienst: Urlaub\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: keine weiteren erkannt\; Dauer: 8 Stunden\; Beginn laut Plan unbekannt
-+DESCRIPTION:Person: Wieder D.\; Dienstkürzel: U\; Dienst: Urlaub\; Quelle: 2612 V3.pdf\; Planversion: 3\; Besatzungsmitglieder: keine weiteren erkannt\; Dauer: 8 Stunden\; Beginn laut Plan unbekannt
-
-GEÄNDERT: wieder-d-20261204@kalender-automation.local
---- alt
-+++ neu
-@@ -2,4 +2,4 @@
- DTSTART;VALUE=DATE:20261204
- DTEND;VALUE=DATE:20261205
- SUMMARY:U - Urlaub
--DESCRIPTION:Person: Wieder D.\; Dienstkürzel: U\; Dienst: Urlaub\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: keine weiteren erkannt\; Dauer: 8 Stunden\; Beginn laut Plan unbekannt
-+DESCRIPTION:Person: Wieder D.\; Dienstkürzel: U\; Dienst: Urlaub\; Quelle: 2612 V3.pdf\; Planversion: 3\; Besatzungsmitglieder: keine weiteren erkannt\; Dauer: 8 Stunden\; Beginn laut Plan unbekannt
-
-GEÄNDERT: wieder-d-20261205@kalender-automation.local
---- alt
-+++ neu
-@@ -2,4 +2,4 @@
- DTSTART;VALUE=DATE:20261205
- DTEND;VALUE=DATE:20261206
- SUMMARY:U - Urlaub
--DESCRIPTION:Person: Wieder D.\; Dienstkürzel: U\; Dienst: Urlaub\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: keine weiteren erkannt\; Dauer: 8 Stunden\; Beginn laut Plan unbekannt
-+DESCRIPTION:Person: Wieder D.\; Dienstkürzel: U\; Dienst: Urlaub\; Quelle: 2612 V3.pdf\; Planversion: 3\; Besatzungsmitglieder: keine weiteren erkannt\; Dauer: 8 Stunden\; Beginn laut Plan unbekannt
-
-GEÄNDERT: wieder-d-20261206@kalender-automation.local
---- alt
-+++ neu
-@@ -2,4 +2,4 @@
- DTSTART;VALUE=DATE:20261206
- DTEND;VALUE=DATE:20261207
- SUMMARY:U - Urlaub
--DESCRIPTION:Person: Wieder D.\; Dienstkürzel: U\; Dienst: Urlaub\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: keine weiteren erkannt\; Dauer: 8 Stunden\; Beginn laut Plan unbekannt
-+DESCRIPTION:Person: Wieder D.\; Dienstkürzel: U\; Dienst: Urlaub\; Quelle: 2612 V3.pdf\; Planversion: 3\; Besatzungsmitglieder: keine weiteren erkannt\; Dauer: 8 Stunden\; Beginn laut Plan unbekannt
-
-GEÄNDERT: wieder-d-20261207@kalender-automation.local
---- alt
-+++ neu
-@@ -2,4 +2,4 @@
- DTSTART;TZID=Europe/Vienna:20261207T070000
- DTEND;TZID=Europe/Vienna:20261207T190000
- SUMMARY:20T - Tour 20 - T - 07:00-19:00
--DESCRIPTION:Person: Wieder D.\; Dienstkürzel: 20T\; Dienst: Tour 20 - T - 07:00-19:00\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Dorfer L. (20F Rolle F)\, Schönbauer V. (20B Rolle B)
-+DESCRIPTION:Person: Wieder D.\; Dienstkürzel: 20T\; Dienst: Tour 20 - T - 07:00-19:00\; Quelle: 2612 V3.pdf\; Planversion: 3\; Besatzungsmitglieder: Dorfer L. (20F Rolle F)\, Schönbauer V. (20B Rolle B)
+@@ -1,5 +1,5 @@
+ UID:wieder-d-20261105@kalender-automation.local
+-DTSTART;VALUE=DATE:20261105
+-DTEND;VALUE=DATE:20261106
+-SUMMARY:02T - Unbekanntes Dienstkürzel
+-DESCRIPTION:Person: Wieder D.\; Dienstkürzel: 02T\; Dienst: Unbekanntes Dienstkürzel\; Quelle: 2611 V3.pdf\; Planversion: 3\; Besatzungsmitglieder: Pichler P. (02F Rolle F)\; Dauer: 8 Stunden\; Beginn laut Plan unbekannt
++DTSTART;TZID=Europe/Vienna:20261105T060000
++DTEND;TZID=Europe/Vienna:20261105T170000
++SUMMARY:02T - Tour 2 - TF - 06:00-17:00
++DESCRIPTION:Person: Wieder D.\; Dienstkürzel: 02T\; Dienst: Tour 2 - TF - 06:00-17:00\; Quelle: 2611 V3.pdf\; Planversion: 3\; Besatzungsmitglieder: Pichler P. (02F Rolle F)
 
 GEÄNDERT: wieder-d-20261209@kalender-automation.local
 --- alt
 +++ neu
 @@ -1,5 +1,5 @@
  UID:wieder-d-20261209@kalender-automation.local
--DTSTART;TZID=Europe/Vienna:20261209T070000
--DTEND;TZID=Europe/Vienna:20261209T180000
--SUMMARY:FD - Fahrdienstreserve
--DESCRIPTION:Person: Wieder D.\; Dienstkürzel: FD\; Dienst: Fahrdienstreserve\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: keine weiteren erkannt
-+DTSTART;VALUE=DATE:20261209
-+DTEND;VALUE=DATE:20261210
-+SUMMARY:05B - Unbekanntes Dienstkürzel
-+DESCRIPTION:Person: Wieder D.\; Dienstkürzel: 05B\; Dienst: Unbekanntes Dienstkürzel\; Quelle: 2612 V3.pdf\; Planversion: 3\; Besatzungsmitglieder: Hangler D. (05F Rolle F)\, Spitzelseder A. (05T Rolle T)\; Dauer: 8 Stunden\; Beginn laut Plan unbekannt
-
-GEÄNDERT: wieder-d-20261211@kalender-automation.local
---- alt
-+++ neu
-@@ -2,4 +2,4 @@
- DTSTART;TZID=Europe/Vienna:20261211T070000
- DTEND;TZID=Europe/Vienna:20261211T190000
- SUMMARY:20T - Tour 20 - T - 07:00-19:00
--DESCRIPTION:Person: Wieder D.\; Dienstkürzel: 20T\; Dienst: Tour 20 - T - 07:00-19:00\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Prehauser T. (20F Rolle F)
-+DESCRIPTION:Person: Wieder D.\; Dienstkürzel: 20T\; Dienst: Tour 20 - T - 07:00-19:00\; Quelle: 2612 V3.pdf\; Planversion: 3\; Besatzungsmitglieder: Holzer J. (20F Rolle F)
-
-GEÄNDERT: wieder-d-20261214@kalender-automation.local
---- alt
-+++ neu
-@@ -1,5 +1,5 @@
- UID:wieder-d-20261214@kalender-automation.local
--DTSTART;TZID=Europe/Vienna:20261214T070000
--DTEND;TZID=Europe/Vienna:20261214T180000
--SUMMARY:FD - Fahrdienstreserve
--DESCRIPTION:Person: Wieder D.\; Dienstkürzel: FD\; Dienst: Fahrdienstreserve\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: keine weiteren erkannt
-+DTSTART;TZID=Europe/Vienna:20261214T073000
-+DTEND;TZID=Europe/Vienna:20261214T193000
-+SUMMARY:R3B - RTW 3 - BF - 7:30-19:30
-+DESCRIPTION:Person: Wieder D.\; Dienstkürzel: R3B\; Dienst: RTW 3 - BF - 7:30-19:30\; Quelle: 2612 V3.pdf\; Planversion: 3\; Besatzungsmitglieder: Canavate M. (R3T Rolle T)\, Penninger R. (R3F Rolle F)
-
-GEÄNDERT: wieder-d-20261215@kalender-automation.local
---- alt
-+++ neu
-@@ -2,4 +2,4 @@
- DTSTART;TZID=Europe/Vienna:20261215T070000
- DTEND;TZID=Europe/Vienna:20261215T193000
- SUMMARY:17T - Tour 17 - TF - 07:00-19:30
--DESCRIPTION:Person: Wieder D.\; Dienstkürzel: 17T\; Dienst: Tour 17 - TF - 07:00-19:30\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Eder P. (17B Rolle B)\, Kittl V. (17F Rolle F)
-+DESCRIPTION:Person: Wieder D.\; Dienstkürzel: 17T\; Dienst: Tour 17 - TF - 07:00-19:30\; Quelle: 2612 V3.pdf\; Planversion: 3\; Besatzungsmitglieder: Eder P. (17B Rolle B)\, Kittl V. (17F Rolle F)
-
-GEÄNDERT: wieder-d-20261216@kalender-automation.local
---- alt
-+++ neu
-@@ -2,4 +2,4 @@
- DTSTART;TZID=Europe/Vienna:20261216T070000
- DTEND;TZID=Europe/Vienna:20261216T190000
- SUMMARY:20T - Tour 20 - T - 07:00-19:00
--DESCRIPTION:Person: Wieder D.\; Dienstkürzel: 20T\; Dienst: Tour 20 - T - 07:00-19:00\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Dorfer L. (20F Rolle F)
-+DESCRIPTION:Person: Wieder D.\; Dienstkürzel: 20T\; Dienst: Tour 20 - T - 07:00-19:00\; Quelle: 2612 V3.pdf\; Planversion: 3\; Besatzungsmitglieder: Dorfer L. (20F Rolle F)
-
-GEÄNDERT: wieder-d-20261218@kalender-automation.local
---- alt
-+++ neu
-@@ -2,4 +2,4 @@
- DTSTART;TZID=Europe/Vienna:20261218T073000
- DTEND;TZID=Europe/Vienna:20261218T193000
- SUMMARY:R4B - RTW 4 - BF - 7:30-19:30
--DESCRIPTION:Person: Wieder D.\; Dienstkürzel: R4B\; Dienst: RTW 4 - BF - 7:30-19:30\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Steinacher M. (R4T Rolle T)\, Weisshuhn G. (R4F Rolle F)
-+DESCRIPTION:Person: Wieder D.\; Dienstkürzel: R4B\; Dienst: RTW 4 - BF - 7:30-19:30\; Quelle: 2612 V3.pdf\; Planversion: 3\; Besatzungsmitglieder: Steinacher M. (R4T Rolle T)\, Weisshuhn G. (R4F Rolle F)
-
-GEÄNDERT: wieder-d-20261219@kalender-automation.local
---- alt
-+++ neu
-@@ -2,4 +2,4 @@
- DTSTART;TZID=Europe/Vienna:20261219T080000
- DTEND;TZID=Europe/Vienna:20261219T193000
- SUMMARY:14T - Tour 14- TF - 08:00-19:30
--DESCRIPTION:Person: Wieder D.\; Dienstkürzel: 14T\; Dienst: Tour 14- TF - 08:00-19:30\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Rebenich F. (14F Rolle F)\, Schmidbaur R. (14B Rolle B)
-+DESCRIPTION:Person: Wieder D.\; Dienstkürzel: 14T\; Dienst: Tour 14- TF - 08:00-19:30\; Quelle: 2612 V3.pdf\; Planversion: 3\; Besatzungsmitglieder: Rebenich F. (14F Rolle F)\, Schmidbaur R. (14B Rolle B)
-
-GEÄNDERT: wieder-d-20261221@kalender-automation.local
---- alt
-+++ neu
-@@ -2,4 +2,4 @@
- DTSTART;TZID=Europe/Vienna:20261221T073000
- DTEND;TZID=Europe/Vienna:20261221T190000
- SUMMARY:18T - Tour 18 - T - 07:30-19:00
--DESCRIPTION:Person: Wieder D.\; Dienstkürzel: 18T\; Dienst: Tour 18 - T - 07:30-19:00\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Göschl M. (18F Rolle F)\, Schönbauer V. (18B Rolle B)
-+DESCRIPTION:Person: Wieder D.\; Dienstkürzel: 18T\; Dienst: Tour 18 - T - 07:30-19:00\; Quelle: 2612 V3.pdf\; Planversion: 3\; Besatzungsmitglieder: Göschl M. (18F Rolle F)\, Schönbauer V. (18B Rolle B)
-
-GEÄNDERT: wieder-d-20261222@kalender-automation.local
---- alt
-+++ neu
-@@ -2,4 +2,4 @@
- DTSTART;TZID=Europe/Vienna:20261222T070000
- DTEND;TZID=Europe/Vienna:20261222T180000
- SUMMARY:FD - Fahrdienstreserve
--DESCRIPTION:Person: Wieder D.\; Dienstkürzel: FD\; Dienst: Fahrdienstreserve\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: keine weiteren erkannt
-+DESCRIPTION:Person: Wieder D.\; Dienstkürzel: FD\; Dienst: Fahrdienstreserve\; Quelle: 2612 V3.pdf\; Planversion: 3\; Besatzungsmitglieder: keine weiteren erkannt
-
-GEÄNDERT: wieder-d-20261223@kalender-automation.local
---- alt
-+++ neu
-@@ -2,4 +2,4 @@
- DTSTART;TZID=Europe/Vienna:20261223T080000
- DTEND;TZID=Europe/Vienna:20261223T193000
- SUMMARY:11T - Tour 11 - TF - 08:00-19:30
--DESCRIPTION:Person: Wieder D.\; Dienstkürzel: 11T\; Dienst: Tour 11 - TF - 08:00-19:30\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Haritopoulos M. (11F Rolle F)
-+DESCRIPTION:Person: Wieder D.\; Dienstkürzel: 11T\; Dienst: Tour 11 - TF - 08:00-19:30\; Quelle: 2612 V3.pdf\; Planversion: 3\; Besatzungsmitglieder: Haritopoulos M. (11F Rolle F)
-
-GEÄNDERT: wieder-d-20261229@kalender-automation.local
---- alt
-+++ neu
-@@ -2,4 +2,4 @@
- DTSTART;TZID=Europe/Vienna:20261229T070000
- DTEND;TZID=Europe/Vienna:20261229T190000
- SUMMARY:20T - Tour 20 - T - 07:00-19:00
--DESCRIPTION:Person: Wieder D.\; Dienstkürzel: 20T\; Dienst: Tour 20 - T - 07:00-19:00\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Rossi D. (20F Rolle F)
-+DESCRIPTION:Person: Wieder D.\; Dienstkürzel: 20T\; Dienst: Tour 20 - T - 07:00-19:00\; Quelle: 2612 V3.pdf\; Planversion: 3\; Besatzungsmitglieder: Rossi D. (20F Rolle F)
-
-GEÄNDERT: wieder-d-20261230@kalender-automation.local
---- alt
-+++ neu
-@@ -2,4 +2,4 @@
- DTSTART;TZID=Europe/Vienna:20261230T070000
- DTEND;TZID=Europe/Vienna:20261230T190000
- SUMMARY:20T - Tour 20 - T - 07:00-19:00
--DESCRIPTION:Person: Wieder D.\; Dienstkürzel: 20T\; Dienst: Tour 20 - T - 07:00-19:00\; Quelle: 2612 V2.pdf\; Planversion: 2\; Besatzungsmitglieder: Prehauser T. (20F Rolle F)
-+DESCRIPTION:Person: Wieder D.\; Dienstkürzel: 20T\; Dienst: Tour 20 - T - 07:00-19:00\; Quelle: 2612 V3.pdf\; Planversion: 3\; Besatzungsmitglieder: Prehauser T. (20F Rolle F)
+-DTSTART;VALUE=DATE:20261209
+-DTEND;VALUE=DATE:20261210
+-SUMMARY:05B - Unbekanntes Dienstkürzel
+-DESCRIPTION:Person: Wieder D.\; Dienstkürzel: 05B\; Dienst: Unbekanntes Dienstkürzel\; Quelle: 2612 V3.pdf\; Planversion: 3\; Besatzungsmitglieder: Hangler D. (05F Rolle F)\, Spitzelseder A. (05T Rolle T)\; Dauer: 8 Stunden\; Beginn laut Plan unbekannt
++DTSTART;TZID=Europe/Vienna:20261209T060000
++DTEND;TZID=Europe/Vienna:20261209T180000
++SUMMARY:05B - Tour 5 - BF - 06:00-18:00
++DESCRIPTION:Person: Wieder D.\; Dienstkürzel: 05B\; Dienst: Tour 5 - BF - 06:00-18:00\; Quelle: 2612 V3.pdf\; Planversion: 3\; Besatzungsmitglieder: Hangler D. (05F Rolle F)\, Spitzelseder A. (05T Rolle T)

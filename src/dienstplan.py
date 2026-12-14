@@ -123,6 +123,8 @@ def _parse_definition(code: str, description: str) -> ShiftDefinition:
     times = re.findall(r"(?<!\d)(\d{1,2})\s*:\s*(\d{2})", description)
     start = dt_time(int(times[0][0]), int(times[0][1])) if len(times) >= 1 else None
     end = dt_time(int(times[1][0]), int(times[1][1])) if len(times) >= 2 else None
+    if re.search(r"\bHof\b", description, re.IGNORECASE):
+        start, end = dt_time(7, 0), dt_time(19, 0)
     return ShiftDefinition(code, description.strip(), start, end)
 
 
