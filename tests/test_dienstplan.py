@@ -68,6 +68,27 @@ class DienstplanTests(unittest.TestCase):
         self.assertIn("DTSTART;VALUE=DATE:20261003", ics)
         self.assertNotIn("UID:gruber-j-20261001", ics)
 
+    def test_parse_legend_starting_at_first_tour(self) -> None:
+        from pathlib import Path
+        import tempfile
+
+        text = TEXT.replace(
+            "Gruber J. . 07B SEF",
+            "Gruber J. 01B 07B SEF",
+        ).replace(
+            "06B   Tour 6 - BF - 06:00-18:00",
+            "01B   Tour 1 - BF - 06:00-17:00   06B   Tour 6 - BF - 06:00-18:00",
+        )
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "plan.txt"
+            path.write_text(text, encoding="utf-8")
+            plan = parse_plan(path)
+
+        self.assertEqual(plan.shifts[0].definition.code, "01B")
+        self.assertEqual(plan.shifts[0].definition.start.hour, 6)
+        self.assertEqual(plan.shifts[0].definition.end.hour, 17)
+        self.assertFalse(any("01B" in warning for warning in plan.warnings))
+
     def test_ics_folding_keeps_every_line_within_75_octets(self) -> None:
         folded = _fold("X:" + "ä" * 80)
 

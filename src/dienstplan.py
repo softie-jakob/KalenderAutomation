@@ -246,7 +246,7 @@ def parse_plan(
     legend_start = next(
         (
             index for index, line in enumerate(lines)
-            if re.search(r"\b06B\s+Tour\s+6\b", line)
+            if re.search(r"\b(?:01B\s+Tour\s+1|06B\s+Tour\s+6)\b", line)
         ),
         len(lines),
     )
