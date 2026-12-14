@@ -38,19 +38,22 @@ class DienstplanTests(unittest.TestCase):
         self.assertEqual(definition.end.hour, 18)
         self.assertEqual(definition.end.minute, 0)
 
-    def test_hof_shifts_run_from_seven_to_nineteen(self) -> None:
-        legend = parse_legend([
-            "H1B   Dst Hof Beifahrer 2",
-            "H1F   Dst Hof Fahrer 2",
-            "H1T   Dst Hof Transportführer 2",
-            "HOF   Dst Hof Fahrer - 06:00-18:00",
-            "HOT   Dst Hof Transportführer",
-        ])
+    def test_hof_tour_times_depend_on_tour_code(self) -> None:
+        legend = parse_legend([(
+            "FD Fahrdienst  (Reserve) GM Garagenmeister 06:00-16:00 "
+            "GMT Garagenmeister ZD H1B Dst Hof Beifahrer 2 "
+            "H1F Dst Hof Fahrer 2 H1T Dst Hof Transportführer 2 "
+            "HOF Dst Hof Fahrer HOT Dst Hof Transportführer"
+        )])
 
-        for code in ("H1B", "H1F", "H1T", "HOF", "HOT"):
+        for code in ("HOF", "HOT"):
             with self.subTest(code=code):
                 self.assertEqual(legend[code].start.hour, 7)
                 self.assertEqual(legend[code].end.hour, 19)
+        for code in ("H1B", "H1F", "H1T"):
+            with self.subTest(code=code):
+                self.assertEqual(legend[code].start.hour, 6)
+                self.assertEqual(legend[code].end.hour, 18)
 
     def test_known_codes_are_recognized_in_pdf_legend_layout(self) -> None:
         legend = parse_legend([

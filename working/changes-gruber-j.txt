@@ -1,32 +1,16 @@
 Neue Termine: 0
-Geänderte Termine: 2
+Geänderte Termine: 1
 Entfernte Termine: 0
-Unveränderte Termine: 79
+Unveränderte Termine: 80
 
-GEÄNDERT: gruber-j-20270111@kalender-automation.local
+GEÄNDERT: gruber-j-20270122@kalender-automation.local
 --- alt
 +++ neu
 @@ -1,5 +1,5 @@
- UID:gruber-j-20270111@kalender-automation.local
--DTSTART;VALUE=DATE:20270111
--DTEND;VALUE=DATE:20270112
--SUMMARY:01F - Unbekanntes Dienstkürzel
--DESCRIPTION:Person: Gruber J.\; Dienstkürzel: 01F\; Dienst: Unbekanntes Dienstkürzel\; Quelle: 2701 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: Zopf T. (01F Rolle F)\; Dauer: 8 Stunden\; Beginn laut Plan unbekannt
-+DTSTART;TZID=Europe/Vienna:20270111T060000
-+DTEND;TZID=Europe/Vienna:20270111T170000
-+SUMMARY:01F - Tour 1 - Fahrer - 06:00-17:00
-+DESCRIPTION:Person: Gruber J.\; Dienstkürzel: 01F\; Dienst: Tour 1 - Fahrer - 06:00-17:00\; Quelle: 2701 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: Zopf T. (01F Rolle F)
-
-GEÄNDERT: gruber-j-20270121@kalender-automation.local
---- alt
-+++ neu
-@@ -1,5 +1,5 @@
- UID:gruber-j-20270121@kalender-automation.local
--DTSTART;VALUE=DATE:20270121
--DTEND;VALUE=DATE:20270122
--SUMMARY:01F - Unbekanntes Dienstkürzel
--DESCRIPTION:Person: Gruber J.\; Dienstkürzel: 01F\; Dienst: Unbekanntes Dienstkürzel\; Quelle: 2701 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: Justa R. (01T Rolle T)\, Malm L. (01B Rolle B)\, Zopf T. (01F Rolle F)\; Dauer: 8 Stunden\; Beginn laut Plan unbekannt
-+DTSTART;TZID=Europe/Vienna:20270121T060000
-+DTEND;TZID=Europe/Vienna:20270121T170000
-+SUMMARY:01F - Tour 1 - Fahrer - 06:00-17:00
-+DESCRIPTION:Person: Gruber J.\; Dienstkürzel: 01F\; Dienst: Tour 1 - Fahrer - 06:00-17:00\; Quelle: 2701 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: Justa R. (01T Rolle T)\, Malm L. (01B Rolle B)\, Zopf T. (01F Rolle F)
+ UID:gruber-j-20270122@kalender-automation.local
+-DTSTART;TZID=Europe/Vienna:20270122T070000
+-DTEND;TZID=Europe/Vienna:20270122T190000
++DTSTART;TZID=Europe/Vienna:20270122T060000
++DTEND;TZID=Europe/Vienna:20270122T180000
+ SUMMARY:H1F - Dst Hof Fahrer 2
+ DESCRIPTION:Person: Gruber J.\; Dienstkürzel: H1F\; Dienst: Dst Hof Fahrer 2\; Quelle: 2701 V1.pdf\; Planversion: 1\; Besatzungsmitglieder: Polacsek L. (H1B Rolle B)

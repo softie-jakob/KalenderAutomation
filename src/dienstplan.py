@@ -123,8 +123,10 @@ def _parse_definition(code: str, description: str) -> ShiftDefinition:
     times = re.findall(r"(?<!\d)(\d{1,2})\s*:\s*(\d{2})", description)
     start = dt_time(int(times[0][0]), int(times[0][1])) if len(times) >= 1 else None
     end = dt_time(int(times[1][0]), int(times[1][1])) if len(times) >= 2 else None
-    if re.search(r"\bHof\b", description, re.IGNORECASE):
+    if code.upper() in {"HOF", "HOT"}:
         start, end = dt_time(7, 0), dt_time(19, 0)
+    elif code.upper() in {"H1B", "H1F", "H1T"}:
+        start, end = dt_time(6, 0), dt_time(18, 0)
     return ShiftDefinition(code, description.strip(), start, end)
 
 
@@ -149,6 +151,14 @@ def parse_legend(lines: Iterable[str]) -> dict[str, ShiftDefinition]:
         ):
             code, description = match.groups()
             definitions[code] = _parse_definition(code, description)
+        for match in re.finditer(
+            r"\b(H1B|H1F|H1T|HOF|HOT)\s+(Dst Hof\b.*?)"
+            r"(?=\s+(?:H1B|H1F|H1T|HOF|HOT)\s+|$)",
+            line.strip(),
+            re.IGNORECASE,
+        ):
+            code, description = match.groups()
+            definitions[code.upper()] = _parse_definition(code.upper(), description)
     definitions.update(KNOWN_DEFINITIONS)
     return definitions
 
